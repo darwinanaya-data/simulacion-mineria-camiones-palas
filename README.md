@@ -2,7 +2,7 @@
 
 Modelo de eventos discretos en Python (SimPy) que responde una pregunta: para mover más toneladas, ¿conviene comprar camiones o ampliar el taller?
 
-**Todos los datos son ficticios.** Proyecto personal de aprendizaje.
+**Caso de estudio propio con datos simulados
 
 ## Resultado
 
