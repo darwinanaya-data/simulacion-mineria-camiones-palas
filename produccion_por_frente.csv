@@ -1,0 +1,3601 @@
+﻿Escenario,Repetición,Frente,Toneladas
+Base,0,Centro,421526.3
+Base,0,Norte,505011.9
+Base,0,Sur,322436.9
+Base,1,Centro,432112.3
+Base,1,Norte,470424.6
+Base,1,Sur,359716.7
+Base,2,Centro,470844.1
+Base,2,Norte,532052.9
+Base,2,Sur,379334.5
+Base,3,Centro,412474.2
+Base,3,Norte,442445.0
+Base,3,Sur,330602.0
+Base,4,Centro,413144.9
+Base,4,Norte,492302.2
+Base,4,Sur,345916.1
+Base,5,Centro,427127.0
+Base,5,Norte,484536.7
+Base,5,Sur,362416.9
+Base,6,Centro,345362.4
+Base,6,Norte,439579.4
+Base,6,Sur,317001.1
+Base,7,Centro,387485.7
+Base,7,Norte,453103.8
+Base,7,Sur,323157.9
+Base,8,Centro,458999.1
+Base,8,Norte,489970.1
+Base,8,Sur,324551.6
+Base,9,Centro,379725.6
+Base,9,Norte,511267.6
+Base,9,Sur,314367.9
+Base,10,Centro,435210.2
+Base,10,Norte,523099.3
+Base,10,Sur,292100.6
+Base,11,Centro,387584.2
+Base,11,Norte,365577.3
+Base,11,Sur,359655.7
+Base,12,Centro,441487.7
+Base,12,Norte,491640.3
+Base,12,Sur,334530.2
+Base,13,Centro,344400.4
+Base,13,Norte,420817.7
+Base,13,Sur,319426.0
+Base,14,Centro,384665.0
+Base,14,Norte,463172.9
+Base,14,Sur,315082.2
+Base,15,Centro,437052.1
+Base,15,Norte,526921.0
+Base,15,Sur,322163.2
+Base,16,Centro,331306.3
+Base,16,Norte,469421.9
+Base,16,Sur,284796.6
+Base,17,Centro,435401.3
+Base,17,Norte,510519.1
+Base,17,Sur,356118.7
+Base,18,Centro,436238.8
+Base,18,Norte,484764.6
+Base,18,Sur,318233.2
+Base,19,Centro,409217.9
+Base,19,Norte,472096.7
+Base,19,Sur,346075.9
+Base,20,Centro,379779.7
+Base,20,Norte,508676.1
+Base,20,Sur,351632.0
+Base,21,Centro,441570.9
+Base,21,Norte,442512.3
+Base,21,Sur,359460.4
+Base,22,Centro,428520.3
+Base,22,Norte,533214.3
+Base,22,Sur,329953.6
+Base,23,Centro,395815.6
+Base,23,Norte,470782.7
+Base,23,Sur,302024.0
+Base,24,Centro,390154.5
+Base,24,Norte,477455.9
+Base,24,Sur,319060.6
+Base,25,Centro,446778.9
+Base,25,Norte,436758.0
+Base,25,Sur,376781.0
+Base,26,Centro,407450.3
+Base,26,Norte,456749.8
+Base,26,Sur,299905.1
+Base,27,Centro,392831.3
+Base,27,Norte,428739.6
+Base,27,Sur,311552.4
+Base,28,Centro,368145.2
+Base,28,Norte,502927.3
+Base,28,Sur,334624.1
+Base,29,Centro,381110.2
+Base,29,Norte,424761.4
+Base,29,Sur,323355.3
+Base,30,Centro,323718.0
+Base,30,Norte,415032.8
+Base,30,Sur,354717.3
+Base,31,Centro,413400.2
+Base,31,Norte,486049.2
+Base,31,Sur,364310.8
+Base,32,Centro,421193.3
+Base,32,Norte,472540.4
+Base,32,Sur,357565.9
+Base,33,Centro,438141.9
+Base,33,Norte,496940.5
+Base,33,Sur,314202.5
+Base,34,Centro,385544.5
+Base,34,Norte,461472.6
+Base,34,Sur,353961.6
+Base,35,Centro,411478.8
+Base,35,Norte,491255.0
+Base,35,Sur,336678.7
+Base,36,Centro,458043.1
+Base,36,Norte,439280.5
+Base,36,Sur,370050.3
+Base,37,Centro,419723.1
+Base,37,Norte,463733.5
+Base,37,Sur,282980.6
+Base,38,Centro,407032.3
+Base,38,Norte,423616.6
+Base,38,Sur,309814.0
+Base,39,Centro,323327.4
+Base,39,Norte,484219.4
+Base,39,Sur,338785.1
+Base,40,Centro,433569.3
+Base,40,Norte,388244.3
+Base,40,Sur,364592.2
+Base,41,Centro,401321.7
+Base,41,Norte,487221.8
+Base,41,Sur,307369.5
+Base,42,Centro,371498.2
+Base,42,Norte,485333.9
+Base,42,Sur,315285.6
+Base,43,Centro,413749.1
+Base,43,Norte,441490.9
+Base,43,Sur,274895.0
+Base,44,Centro,420423.2
+Base,44,Norte,459829.2
+Base,44,Sur,368237.0
+Base,45,Centro,405472.7
+Base,45,Norte,518491.0
+Base,45,Sur,338448.0
+Base,46,Centro,388336.9
+Base,46,Norte,493919.9
+Base,46,Sur,368790.0
+Base,47,Centro,418942.5
+Base,47,Norte,433032.7
+Base,47,Sur,337433.3
+Base,48,Centro,391065.6
+Base,48,Norte,426855.3
+Base,48,Sur,306638.2
+Base,49,Centro,437466.8
+Base,49,Norte,479586.7
+Base,49,Sur,317107.4
+Base,50,Centro,374749.6
+Base,50,Norte,488330.4
+Base,50,Sur,325435.5
+Base,51,Centro,425880.1
+Base,51,Norte,453866.0
+Base,51,Sur,347867.6
+Base,52,Centro,332904.4
+Base,52,Norte,444511.7
+Base,52,Sur,288738.7
+Base,53,Centro,423350.8
+Base,53,Norte,452357.2
+Base,53,Sur,260339.1
+Base,54,Centro,394693.4
+Base,54,Norte,483103.0
+Base,54,Sur,310412.5
+Base,55,Centro,432114.2
+Base,55,Norte,438232.7
+Base,55,Sur,283054.5
+Base,56,Centro,374854.6
+Base,56,Norte,519087.8
+Base,56,Sur,345784.4
+Base,57,Centro,422222.3
+Base,57,Norte,518953.8
+Base,57,Sur,334137.0
+Base,58,Centro,388567.2
+Base,58,Norte,503969.6
+Base,58,Sur,354623.8
+Base,59,Centro,378747.6
+Base,59,Norte,489244.3
+Base,59,Sur,279027.7
+Base,60,Centro,409892.3
+Base,60,Norte,460076.4
+Base,60,Sur,350245.2
+Base,61,Centro,398370.9
+Base,61,Norte,405332.2
+Base,61,Sur,333142.2
+Base,62,Centro,382254.3
+Base,62,Norte,440577.7
+Base,62,Sur,313217.1
+Base,63,Centro,344377.7
+Base,63,Norte,402361.3
+Base,63,Sur,308256.3
+Base,64,Centro,440499.6
+Base,64,Norte,490228.7
+Base,64,Sur,351347.5
+Base,65,Centro,371157.6
+Base,65,Norte,428460.9
+Base,65,Sur,338911.3
+Base,66,Centro,372852.1
+Base,66,Norte,450800.2
+Base,66,Sur,281208.8
+Base,67,Centro,424886.6
+Base,67,Norte,403581.3
+Base,67,Sur,342219.1
+Base,68,Centro,441229.1
+Base,68,Norte,469086.8
+Base,68,Sur,298317.7
+Base,69,Centro,430820.4
+Base,69,Norte,470716.2
+Base,69,Sur,337908.7
+Base,70,Centro,308837.1
+Base,70,Norte,421541.0
+Base,70,Sur,290058.3
+Base,71,Centro,430438.5
+Base,71,Norte,423812.5
+Base,71,Sur,345450.8
+Base,72,Centro,439330.5
+Base,72,Norte,446731.1
+Base,72,Sur,378411.5
+Base,73,Centro,405695.9
+Base,73,Norte,508810.2
+Base,73,Sur,327954.5
+Base,74,Centro,434780.3
+Base,74,Norte,438429.6
+Base,74,Sur,274327.9
+Base,75,Centro,416267.7
+Base,75,Norte,512548.5
+Base,75,Sur,329068.6
+Base,76,Centro,441875.7
+Base,76,Norte,439990.0
+Base,76,Sur,362850.8
+Base,77,Centro,448363.3
+Base,77,Norte,480565.7
+Base,77,Sur,334740.1
+Base,78,Centro,381570.4
+Base,78,Norte,468639.8
+Base,78,Sur,326793.2
+Base,79,Centro,378526.1
+Base,79,Norte,457141.4
+Base,79,Sur,287516.5
+Base,80,Centro,332025.8
+Base,80,Norte,428189.9
+Base,80,Sur,288097.7
+Base,81,Centro,365763.8
+Base,81,Norte,463783.6
+Base,81,Sur,355349.7
+Base,82,Centro,449056.4
+Base,82,Norte,503397.1
+Base,82,Sur,285757.9
+Base,83,Centro,444900.3
+Base,83,Norte,492871.9
+Base,83,Sur,309085.6
+Base,84,Centro,403022.6
+Base,84,Norte,442906.7
+Base,84,Sur,329732.8
+Base,85,Centro,377918.0
+Base,85,Norte,503776.1
+Base,85,Sur,299684.0
+Base,86,Centro,409641.2
+Base,86,Norte,477785.6
+Base,86,Sur,322473.4
+Base,87,Centro,386845.4
+Base,87,Norte,489593.4
+Base,87,Sur,307524.6
+Base,88,Centro,343576.2
+Base,88,Norte,467769.3
+Base,88,Sur,327477.0
+Base,89,Centro,406012.9
+Base,89,Norte,441433.5
+Base,89,Sur,334520.7
+Base,90,Centro,380799.9
+Base,90,Norte,502300.1
+Base,90,Sur,334206.6
+Base,91,Centro,312927.7
+Base,91,Norte,440858.7
+Base,91,Sur,286938.0
+Base,92,Centro,406103.3
+Base,92,Norte,492381.8
+Base,92,Sur,356377.6
+Base,93,Centro,380389.8
+Base,93,Norte,494769.8
+Base,93,Sur,300835.6
+Base,94,Centro,341190.0
+Base,94,Norte,465551.2
+Base,94,Sur,317298.5
+Base,95,Centro,428651.3
+Base,95,Norte,472960.0
+Base,95,Sur,369025.0
+Base,96,Centro,377077.7
+Base,96,Norte,408023.1
+Base,96,Sur,314802.5
+Base,97,Centro,448877.7
+Base,97,Norte,447511.1
+Base,97,Sur,353699.5
+Base,98,Centro,451857.5
+Base,98,Norte,536876.4
+Base,98,Sur,344724.9
+Base,99,Centro,368123.4
+Base,99,Norte,437565.4
+Base,99,Sur,312891.9
+Base,100,Centro,393657.9
+Base,100,Norte,504638.9
+Base,100,Sur,316464.7
+Base,101,Centro,298590.0
+Base,101,Norte,484065.9
+Base,101,Sur,342422.2
+Base,102,Centro,406390.7
+Base,102,Norte,416681.0
+Base,102,Sur,285813.3
+Base,103,Centro,371520.2
+Base,103,Norte,519352.9
+Base,103,Sur,368845.4
+Base,104,Centro,313302.9
+Base,104,Norte,431342.1
+Base,104,Sur,283860.2
+Base,105,Centro,379737.0
+Base,105,Norte,505812.4
+Base,105,Sur,338861.3
+Base,106,Centro,420790.2
+Base,106,Norte,446791.8
+Base,106,Sur,294166.5
+Base,107,Centro,351794.3
+Base,107,Norte,461258.5
+Base,107,Sur,355798.1
+Base,108,Centro,382945.3
+Base,108,Norte,404965.9
+Base,108,Sur,333767.5
+Base,109,Centro,387469.4
+Base,109,Norte,478632.4
+Base,109,Sur,335043.7
+Base,110,Centro,372233.1
+Base,110,Norte,499614.9
+Base,110,Sur,271446.8
+Base,111,Centro,360089.5
+Base,111,Norte,501626.6
+Base,111,Sur,350249.3
+Base,112,Centro,409679.5
+Base,112,Norte,483540.6
+Base,112,Sur,322503.5
+Base,113,Centro,430605.5
+Base,113,Norte,428867.3
+Base,113,Sur,330267.4
+Base,114,Centro,355282.9
+Base,114,Norte,389338.9
+Base,114,Sur,343653.5
+Base,115,Centro,402037.6
+Base,115,Norte,461013.2
+Base,115,Sur,348373.9
+Base,116,Centro,405114.2
+Base,116,Norte,497936.5
+Base,116,Sur,335984.1
+Base,117,Centro,383113.6
+Base,117,Norte,512222.9
+Base,117,Sur,314696.7
+Base,118,Centro,379352.3
+Base,118,Norte,504193.3
+Base,118,Sur,344415.9
+Base,119,Centro,348500.2
+Base,119,Norte,425814.4
+Base,119,Sur,264171.6
+Base,120,Centro,381280.0
+Base,120,Norte,418112.9
+Base,120,Sur,292744.9
+Base,121,Centro,389476.3
+Base,121,Norte,492157.5
+Base,121,Sur,335921.4
+Base,122,Centro,440235.2
+Base,122,Norte,463969.6
+Base,122,Sur,315417.7
+Base,123,Centro,398062.2
+Base,123,Norte,503482.5
+Base,123,Sur,310260.8
+Base,124,Centro,411974.7
+Base,124,Norte,505731.4
+Base,124,Sur,345635.3
+Base,125,Centro,367720.0
+Base,125,Norte,466455.9
+Base,125,Sur,315356.6
+Base,126,Centro,423988.2
+Base,126,Norte,442790.0
+Base,126,Sur,343092.8
+Base,127,Centro,418719.3
+Base,127,Norte,468359.3
+Base,127,Sur,354227.3
+Base,128,Centro,322103.8
+Base,128,Norte,480299.9
+Base,128,Sur,311162.5
+Base,129,Centro,332443.5
+Base,129,Norte,405906.4
+Base,129,Sur,251438.9
+Base,130,Centro,403636.0
+Base,130,Norte,514272.7
+Base,130,Sur,343851.6
+Base,131,Centro,397336.4
+Base,131,Norte,451674.5
+Base,131,Sur,296449.6
+Base,132,Centro,399284.6
+Base,132,Norte,445442.9
+Base,132,Sur,337168.9
+Base,133,Centro,411376.7
+Base,133,Norte,507916.1
+Base,133,Sur,320681.1
+Base,134,Centro,368175.5
+Base,134,Norte,463664.4
+Base,134,Sur,336033.1
+Base,135,Centro,435863.5
+Base,135,Norte,503891.5
+Base,135,Sur,351424.4
+Base,136,Centro,401742.8
+Base,136,Norte,437750.9
+Base,136,Sur,360743.2
+Base,137,Centro,413889.4
+Base,137,Norte,508265.0
+Base,137,Sur,373801.7
+Base,138,Centro,424454.1
+Base,138,Norte,402436.8
+Base,138,Sur,335761.0
+Base,139,Centro,368049.8
+Base,139,Norte,393302.6
+Base,139,Sur,259233.2
+Base,140,Centro,345559.1
+Base,140,Norte,415470.1
+Base,140,Sur,311788.3
+Base,141,Centro,364624.6
+Base,141,Norte,390368.4
+Base,141,Sur,294833.6
+Base,142,Centro,388191.1
+Base,142,Norte,475094.0
+Base,142,Sur,289052.5
+Base,143,Centro,329075.4
+Base,143,Norte,504371.0
+Base,143,Sur,347658.5
+Base,144,Centro,385293.0
+Base,144,Norte,423718.5
+Base,144,Sur,326852.3
+Base,145,Centro,323640.0
+Base,145,Norte,504454.0
+Base,145,Sur,322300.0
+Base,146,Centro,407900.6
+Base,146,Norte,452801.2
+Base,146,Sur,320764.1
+Base,147,Centro,418457.4
+Base,147,Norte,424070.3
+Base,147,Sur,365181.6
+Base,148,Centro,405156.5
+Base,148,Norte,426010.4
+Base,148,Sur,343506.5
+Base,149,Centro,311918.5
+Base,149,Norte,470256.7
+Base,149,Sur,287187.6
++3 camiones,0,Centro,481215.1
++3 camiones,0,Norte,447945.2
++3 camiones,0,Sur,342248.7
++3 camiones,1,Centro,414777.5
++3 camiones,1,Norte,481237.7
++3 camiones,1,Sur,304704.9
++3 camiones,2,Centro,445939.5
++3 camiones,2,Norte,540808.9
++3 camiones,2,Sur,312883.2
++3 camiones,3,Centro,483694.4
++3 camiones,3,Norte,470377.9
++3 camiones,3,Sur,372583.2
++3 camiones,4,Centro,451477.6
++3 camiones,4,Norte,494708.1
++3 camiones,4,Sur,381162.6
++3 camiones,5,Centro,357865.6
++3 camiones,5,Norte,479098.6
++3 camiones,5,Sur,378218.6
++3 camiones,6,Centro,385698.6
++3 camiones,6,Norte,513096.5
++3 camiones,6,Sur,370458.1
++3 camiones,7,Centro,445382.1
++3 camiones,7,Norte,370493.9
++3 camiones,7,Sur,327973.3
++3 camiones,8,Centro,501555.9
++3 camiones,8,Norte,520222.0
++3 camiones,8,Sur,390500.6
++3 camiones,9,Centro,419330.4
++3 camiones,9,Norte,464275.1
++3 camiones,9,Sur,358581.2
++3 camiones,10,Centro,403687.5
++3 camiones,10,Norte,446638.9
++3 camiones,10,Sur,309939.2
++3 camiones,11,Centro,457940.7
++3 camiones,11,Norte,480961.1
++3 camiones,11,Sur,377134.2
++3 camiones,12,Centro,431951.7
++3 camiones,12,Norte,492424.8
++3 camiones,12,Sur,395384.6
++3 camiones,13,Centro,425788.6
++3 camiones,13,Norte,526726.6
++3 camiones,13,Sur,397762.2
++3 camiones,14,Centro,441194.3
++3 camiones,14,Norte,517660.1
++3 camiones,14,Sur,299662.2
++3 camiones,15,Centro,415025.7
++3 camiones,15,Norte,528774.2
++3 camiones,15,Sur,342293.1
++3 camiones,16,Centro,428449.7
++3 camiones,16,Norte,483043.9
++3 camiones,16,Sur,323332.0
++3 camiones,17,Centro,471151.1
++3 camiones,17,Norte,508600.1
++3 camiones,17,Sur,424099.8
++3 camiones,18,Centro,412975.2
++3 camiones,18,Norte,488810.8
++3 camiones,18,Sur,326446.0
++3 camiones,19,Centro,447298.2
++3 camiones,19,Norte,519323.9
++3 camiones,19,Sur,371878.7
++3 camiones,20,Centro,395785.3
++3 camiones,20,Norte,467114.4
++3 camiones,20,Sur,317358.2
++3 camiones,21,Centro,395937.4
++3 camiones,21,Norte,499782.7
++3 camiones,21,Sur,301288.5
++3 camiones,22,Centro,412298.5
++3 camiones,22,Norte,528752.6
++3 camiones,22,Sur,374582.7
++3 camiones,23,Centro,486599.8
++3 camiones,23,Norte,526361.8
++3 camiones,23,Sur,360213.3
++3 camiones,24,Centro,435112.2
++3 camiones,24,Norte,490726.3
++3 camiones,24,Sur,371089.9
++3 camiones,25,Centro,372036.7
++3 camiones,25,Norte,452587.5
++3 camiones,25,Sur,318676.1
++3 camiones,26,Centro,422747.7
++3 camiones,26,Norte,475476.4
++3 camiones,26,Sur,327357.7
++3 camiones,27,Centro,402659.7
++3 camiones,27,Norte,479722.1
++3 camiones,27,Sur,342244.8
++3 camiones,28,Centro,423346.8
++3 camiones,28,Norte,508350.1
++3 camiones,28,Sur,377280.0
++3 camiones,29,Centro,386853.7
++3 camiones,29,Norte,458690.6
++3 camiones,29,Sur,356941.7
++3 camiones,30,Centro,451343.5
++3 camiones,30,Norte,524449.2
++3 camiones,30,Sur,380296.5
++3 camiones,31,Centro,434332.3
++3 camiones,31,Norte,456543.7
++3 camiones,31,Sur,384066.6
++3 camiones,32,Centro,428384.5
++3 camiones,32,Norte,458478.5
++3 camiones,32,Sur,366128.9
++3 camiones,33,Centro,489847.7
++3 camiones,33,Norte,492133.2
++3 camiones,33,Sur,385898.1
++3 camiones,34,Centro,414325.9
++3 camiones,34,Norte,516808.9
++3 camiones,34,Sur,363984.3
++3 camiones,35,Centro,364943.4
++3 camiones,35,Norte,482094.6
++3 camiones,35,Sur,374927.8
++3 camiones,36,Centro,490327.9
++3 camiones,36,Norte,489098.8
++3 camiones,36,Sur,412589.1
++3 camiones,37,Centro,453763.6
++3 camiones,37,Norte,474686.8
++3 camiones,37,Sur,367334.7
++3 camiones,38,Centro,425047.0
++3 camiones,38,Norte,488895.2
++3 camiones,38,Sur,388371.8
++3 camiones,39,Centro,375442.8
++3 camiones,39,Norte,421180.3
++3 camiones,39,Sur,312540.9
++3 camiones,40,Centro,453102.6
++3 camiones,40,Norte,457333.0
++3 camiones,40,Sur,364335.9
++3 camiones,41,Centro,410960.4
++3 camiones,41,Norte,366285.5
++3 camiones,41,Sur,335678.4
++3 camiones,42,Centro,411825.4
++3 camiones,42,Norte,526536.2
++3 camiones,42,Sur,369460.2
++3 camiones,43,Centro,395535.5
++3 camiones,43,Norte,504718.9
++3 camiones,43,Sur,330099.0
++3 camiones,44,Centro,457462.1
++3 camiones,44,Norte,461061.6
++3 camiones,44,Sur,414190.0
++3 camiones,45,Centro,402916.1
++3 camiones,45,Norte,511685.6
++3 camiones,45,Sur,377310.5
++3 camiones,46,Centro,390533.6
++3 camiones,46,Norte,496954.7
++3 camiones,46,Sur,349645.2
++3 camiones,47,Centro,450117.9
++3 camiones,47,Norte,509984.9
++3 camiones,47,Sur,356783.1
++3 camiones,48,Centro,436100.2
++3 camiones,48,Norte,458133.5
++3 camiones,48,Sur,371812.4
++3 camiones,49,Centro,382334.2
++3 camiones,49,Norte,522852.6
++3 camiones,49,Sur,336061.2
++3 camiones,50,Centro,387311.5
++3 camiones,50,Norte,479679.6
++3 camiones,50,Sur,322411.5
++3 camiones,51,Centro,418326.8
++3 camiones,51,Norte,465347.3
++3 camiones,51,Sur,340825.9
++3 camiones,52,Centro,427282.2
++3 camiones,52,Norte,477181.6
++3 camiones,52,Sur,329636.5
++3 camiones,53,Centro,449518.7
++3 camiones,53,Norte,523395.1
++3 camiones,53,Sur,301059.7
++3 camiones,54,Centro,424857.6
++3 camiones,54,Norte,496216.2
++3 camiones,54,Sur,389281.3
++3 camiones,55,Centro,482290.6
++3 camiones,55,Norte,483004.1
++3 camiones,55,Sur,233660.3
++3 camiones,56,Centro,457469.0
++3 camiones,56,Norte,531461.0
++3 camiones,56,Sur,375312.8
++3 camiones,57,Centro,436905.5
++3 camiones,57,Norte,465717.0
++3 camiones,57,Sur,296027.5
++3 camiones,58,Centro,392152.3
++3 camiones,58,Norte,464399.5
++3 camiones,58,Sur,299498.0
++3 camiones,59,Centro,417458.5
++3 camiones,59,Norte,465560.3
++3 camiones,59,Sur,332609.6
++3 camiones,60,Centro,400552.6
++3 camiones,60,Norte,460702.5
++3 camiones,60,Sur,336144.5
++3 camiones,61,Centro,426637.8
++3 camiones,61,Norte,481833.2
++3 camiones,61,Sur,363144.3
++3 camiones,62,Centro,377105.5
++3 camiones,62,Norte,510697.5
++3 camiones,62,Sur,365249.1
++3 camiones,63,Centro,414380.9
++3 camiones,63,Norte,514082.9
++3 camiones,63,Sur,384025.5
++3 camiones,64,Centro,455226.4
++3 camiones,64,Norte,462467.1
++3 camiones,64,Sur,363771.6
++3 camiones,65,Centro,457487.4
++3 camiones,65,Norte,498962.3
++3 camiones,65,Sur,390658.5
++3 camiones,66,Centro,443089.6
++3 camiones,66,Norte,532597.3
++3 camiones,66,Sur,367099.4
++3 camiones,67,Centro,463194.2
++3 camiones,67,Norte,484313.5
++3 camiones,67,Sur,407456.0
++3 camiones,68,Centro,404426.3
++3 camiones,68,Norte,492549.9
++3 camiones,68,Sur,319933.9
++3 camiones,69,Centro,342297.8
++3 camiones,69,Norte,454560.2
++3 camiones,69,Sur,306285.6
++3 camiones,70,Centro,437578.3
++3 camiones,70,Norte,483044.6
++3 camiones,70,Sur,381065.9
++3 camiones,71,Centro,402562.3
++3 camiones,71,Norte,462057.2
++3 camiones,71,Sur,374282.7
++3 camiones,72,Centro,418893.7
++3 camiones,72,Norte,503017.7
++3 camiones,72,Sur,396560.8
++3 camiones,73,Centro,424120.0
++3 camiones,73,Norte,429706.1
++3 camiones,73,Sur,285944.9
++3 camiones,74,Centro,348440.3
++3 camiones,74,Norte,505974.5
++3 camiones,74,Sur,363525.9
++3 camiones,75,Centro,437543.4
++3 camiones,75,Norte,499273.8
++3 camiones,75,Sur,334084.6
++3 camiones,76,Centro,479669.8
++3 camiones,76,Norte,498499.7
++3 camiones,76,Sur,391994.8
++3 camiones,77,Centro,436406.9
++3 camiones,77,Norte,505898.8
++3 camiones,77,Sur,338592.2
++3 camiones,78,Centro,341878.2
++3 camiones,78,Norte,367085.2
++3 camiones,78,Sur,255015.2
++3 camiones,79,Centro,407644.4
++3 camiones,79,Norte,470871.9
++3 camiones,79,Sur,351000.9
++3 camiones,80,Centro,439656.5
++3 camiones,80,Norte,459941.9
++3 camiones,80,Sur,372049.3
++3 camiones,81,Centro,453625.8
++3 camiones,81,Norte,495102.3
++3 camiones,81,Sur,413477.3
++3 camiones,82,Centro,452094.3
++3 camiones,82,Norte,499988.0
++3 camiones,82,Sur,297687.7
++3 camiones,83,Centro,409396.5
++3 camiones,83,Norte,451933.7
++3 camiones,83,Sur,343778.9
++3 camiones,84,Centro,419200.4
++3 camiones,84,Norte,515328.6
++3 camiones,84,Sur,361137.6
++3 camiones,85,Centro,405967.8
++3 camiones,85,Norte,493114.8
++3 camiones,85,Sur,338446.8
++3 camiones,86,Centro,451006.3
++3 camiones,86,Norte,476109.4
++3 camiones,86,Sur,320034.4
++3 camiones,87,Centro,442373.2
++3 camiones,87,Norte,477687.8
++3 camiones,87,Sur,331560.7
++3 camiones,88,Centro,498111.2
++3 camiones,88,Norte,469841.5
++3 camiones,88,Sur,407172.7
++3 camiones,89,Centro,483165.4
++3 camiones,89,Norte,508447.8
++3 camiones,89,Sur,391426.9
++3 camiones,90,Centro,393430.5
++3 camiones,90,Norte,504745.3
++3 camiones,90,Sur,331132.4
++3 camiones,91,Centro,352918.0
++3 camiones,91,Norte,442248.6
++3 camiones,91,Sur,326534.3
++3 camiones,92,Centro,474951.8
++3 camiones,92,Norte,519952.0
++3 camiones,92,Sur,365139.3
++3 camiones,93,Centro,399358.3
++3 camiones,93,Norte,494904.1
++3 camiones,93,Sur,365602.5
++3 camiones,94,Centro,377290.3
++3 camiones,94,Norte,474663.1
++3 camiones,94,Sur,347897.3
++3 camiones,95,Centro,382149.6
++3 camiones,95,Norte,436108.5
++3 camiones,95,Sur,365571.0
++3 camiones,96,Centro,339381.1
++3 camiones,96,Norte,413971.5
++3 camiones,96,Sur,255154.2
++3 camiones,97,Centro,395266.2
++3 camiones,97,Norte,416127.1
++3 camiones,97,Sur,347976.2
++3 camiones,98,Centro,494280.0
++3 camiones,98,Norte,486421.7
++3 camiones,98,Sur,400764.7
++3 camiones,99,Centro,343072.9
++3 camiones,99,Norte,409520.1
++3 camiones,99,Sur,307956.7
++3 camiones,100,Centro,419491.6
++3 camiones,100,Norte,500155.3
++3 camiones,100,Sur,346793.7
++3 camiones,101,Centro,439226.6
++3 camiones,101,Norte,458480.8
++3 camiones,101,Sur,368517.5
++3 camiones,102,Centro,411978.3
++3 camiones,102,Norte,406070.5
++3 camiones,102,Sur,370610.2
++3 camiones,103,Centro,420348.2
++3 camiones,103,Norte,532094.8
++3 camiones,103,Sur,369265.5
++3 camiones,104,Centro,381612.8
++3 camiones,104,Norte,513234.8
++3 camiones,104,Sur,334068.7
++3 camiones,105,Centro,436008.5
++3 camiones,105,Norte,516990.6
++3 camiones,105,Sur,317006.4
++3 camiones,106,Centro,390963.9
++3 camiones,106,Norte,516992.9
++3 camiones,106,Sur,344410.1
++3 camiones,107,Centro,423328.0
++3 camiones,107,Norte,392965.2
++3 camiones,107,Sur,385510.4
++3 camiones,108,Centro,418040.8
++3 camiones,108,Norte,467834.1
++3 camiones,108,Sur,393044.7
++3 camiones,109,Centro,470281.5
++3 camiones,109,Norte,512785.4
++3 camiones,109,Sur,379984.1
++3 camiones,110,Centro,420071.6
++3 camiones,110,Norte,516187.8
++3 camiones,110,Sur,310222.3
++3 camiones,111,Centro,459375.7
++3 camiones,111,Norte,511771.0
++3 camiones,111,Sur,374253.2
++3 camiones,112,Centro,464718.5
++3 camiones,112,Norte,478521.7
++3 camiones,112,Sur,297219.6
++3 camiones,113,Centro,398335.1
++3 camiones,113,Norte,476659.6
++3 camiones,113,Sur,341651.3
++3 camiones,114,Centro,459403.5
++3 camiones,114,Norte,479091.7
++3 camiones,114,Sur,354778.0
++3 camiones,115,Centro,419926.6
++3 camiones,115,Norte,527475.1
++3 camiones,115,Sur,364929.5
++3 camiones,116,Centro,392028.9
++3 camiones,116,Norte,390641.3
++3 camiones,116,Sur,300959.6
++3 camiones,117,Centro,401551.6
++3 camiones,117,Norte,473075.5
++3 camiones,117,Sur,319471.8
++3 camiones,118,Centro,470500.7
++3 camiones,118,Norte,496151.0
++3 camiones,118,Sur,388725.7
++3 camiones,119,Centro,439546.3
++3 camiones,119,Norte,495713.4
++3 camiones,119,Sur,359402.4
++3 camiones,120,Centro,441442.7
++3 camiones,120,Norte,472672.3
++3 camiones,120,Sur,399413.1
++3 camiones,121,Centro,433184.0
++3 camiones,121,Norte,411955.4
++3 camiones,121,Sur,340787.4
++3 camiones,122,Centro,415777.8
++3 camiones,122,Norte,509750.5
++3 camiones,122,Sur,390355.5
++3 camiones,123,Centro,367123.0
++3 camiones,123,Norte,449855.5
++3 camiones,123,Sur,331550.4
++3 camiones,124,Centro,409347.7
++3 camiones,124,Norte,543442.4
++3 camiones,124,Sur,386024.7
++3 camiones,125,Centro,377164.7
++3 camiones,125,Norte,515922.1
++3 camiones,125,Sur,337987.8
++3 camiones,126,Centro,471049.6
++3 camiones,126,Norte,510755.9
++3 camiones,126,Sur,407543.5
++3 camiones,127,Centro,410908.6
++3 camiones,127,Norte,495258.6
++3 camiones,127,Sur,344915.3
++3 camiones,128,Centro,385517.4
++3 camiones,128,Norte,469933.1
++3 camiones,128,Sur,337868.3
++3 camiones,129,Centro,423138.9
++3 camiones,129,Norte,501592.6
++3 camiones,129,Sur,275350.9
++3 camiones,130,Centro,367770.3
++3 camiones,130,Norte,463988.4
++3 camiones,130,Sur,304512.8
++3 camiones,131,Centro,411717.2
++3 camiones,131,Norte,401799.9
++3 camiones,131,Sur,388496.4
++3 camiones,132,Centro,418066.3
++3 camiones,132,Norte,521191.8
++3 camiones,132,Sur,389553.4
++3 camiones,133,Centro,381014.0
++3 camiones,133,Norte,516779.7
++3 camiones,133,Sur,309770.8
++3 camiones,134,Centro,441813.4
++3 camiones,134,Norte,500804.7
++3 camiones,134,Sur,396585.9
++3 camiones,135,Centro,418260.7
++3 camiones,135,Norte,514893.1
++3 camiones,135,Sur,389355.7
++3 camiones,136,Centro,435495.9
++3 camiones,136,Norte,481285.8
++3 camiones,136,Sur,359441.9
++3 camiones,137,Centro,470392.2
++3 camiones,137,Norte,494490.5
++3 camiones,137,Sur,375746.0
++3 camiones,138,Centro,424177.7
++3 camiones,138,Norte,432646.6
++3 camiones,138,Sur,345868.2
++3 camiones,139,Centro,455563.9
++3 camiones,139,Norte,497509.8
++3 camiones,139,Sur,306441.5
++3 camiones,140,Centro,488121.7
++3 camiones,140,Norte,504213.7
++3 camiones,140,Sur,368730.1
++3 camiones,141,Centro,300124.8
++3 camiones,141,Norte,401629.2
++3 camiones,141,Sur,336485.0
++3 camiones,142,Centro,430295.0
++3 camiones,142,Norte,477920.9
++3 camiones,142,Sur,364360.2
++3 camiones,143,Centro,434785.4
++3 camiones,143,Norte,482060.6
++3 camiones,143,Sur,381728.2
++3 camiones,144,Centro,346546.7
++3 camiones,144,Norte,409610.0
++3 camiones,144,Sur,349257.6
++3 camiones,145,Centro,468468.0
++3 camiones,145,Norte,514586.0
++3 camiones,145,Sur,399810.3
++3 camiones,146,Centro,442586.1
++3 camiones,146,Norte,440021.9
++3 camiones,146,Sur,376130.8
++3 camiones,147,Centro,453717.3
++3 camiones,147,Norte,517671.2
++3 camiones,147,Sur,395950.7
++3 camiones,148,Centro,475503.8
++3 camiones,148,Norte,501231.6
++3 camiones,148,Sur,390198.6
++3 camiones,149,Centro,450880.5
++3 camiones,149,Norte,432409.7
++3 camiones,149,Sur,328574.2
++1 puesto de taller,0,Centro,463411.9
++1 puesto de taller,0,Norte,516939.3
++1 puesto de taller,0,Sur,381627.7
++1 puesto de taller,1,Centro,387535.1
++1 puesto de taller,1,Norte,504737.5
++1 puesto de taller,1,Sur,351743.8
++1 puesto de taller,2,Centro,463929.2
++1 puesto de taller,2,Norte,539836.2
++1 puesto de taller,2,Sur,321873.5
++1 puesto de taller,3,Centro,408729.0
++1 puesto de taller,3,Norte,519450.7
++1 puesto de taller,3,Sur,348742.1
++1 puesto de taller,4,Centro,400799.2
++1 puesto de taller,4,Norte,445893.7
++1 puesto de taller,4,Sur,334975.8
++1 puesto de taller,5,Centro,450782.9
++1 puesto de taller,5,Norte,479764.8
++1 puesto de taller,5,Sur,359043.9
++1 puesto de taller,6,Centro,341073.4
++1 puesto de taller,6,Norte,492375.3
++1 puesto de taller,6,Sur,355855.5
++1 puesto de taller,7,Centro,389367.9
++1 puesto de taller,7,Norte,373636.1
++1 puesto de taller,7,Sur,302180.1
++1 puesto de taller,8,Centro,458111.7
++1 puesto de taller,8,Norte,475158.1
++1 puesto de taller,8,Sur,324781.1
++1 puesto de taller,9,Centro,374518.0
++1 puesto de taller,9,Norte,489987.8
++1 puesto de taller,9,Sur,380005.7
++1 puesto de taller,10,Centro,427992.9
++1 puesto de taller,10,Norte,525125.2
++1 puesto de taller,10,Sur,356686.4
++1 puesto de taller,11,Centro,426552.9
++1 puesto de taller,11,Norte,470658.2
++1 puesto de taller,11,Sur,374440.3
++1 puesto de taller,12,Centro,443505.8
++1 puesto de taller,12,Norte,507429.3
++1 puesto de taller,12,Sur,365073.2
++1 puesto de taller,13,Centro,426397.3
++1 puesto de taller,13,Norte,499118.3
++1 puesto de taller,13,Sur,376452.0
++1 puesto de taller,14,Centro,426217.5
++1 puesto de taller,14,Norte,495949.7
++1 puesto de taller,14,Sur,339996.7
++1 puesto de taller,15,Centro,441748.3
++1 puesto de taller,15,Norte,538734.4
++1 puesto de taller,15,Sur,340668.3
++1 puesto de taller,16,Centro,374461.5
++1 puesto de taller,16,Norte,434323.0
++1 puesto de taller,16,Sur,346206.6
++1 puesto de taller,17,Centro,453600.9
++1 puesto de taller,17,Norte,452181.8
++1 puesto de taller,17,Sur,398627.8
++1 puesto de taller,18,Centro,425556.4
++1 puesto de taller,18,Norte,471307.9
++1 puesto de taller,18,Sur,345128.8
++1 puesto de taller,19,Centro,439057.3
++1 puesto de taller,19,Norte,524964.3
++1 puesto de taller,19,Sur,340324.1
++1 puesto de taller,20,Centro,453478.6
++1 puesto de taller,20,Norte,511206.7
++1 puesto de taller,20,Sur,332784.2
++1 puesto de taller,21,Centro,442792.5
++1 puesto de taller,21,Norte,491875.7
++1 puesto de taller,21,Sur,336128.6
++1 puesto de taller,22,Centro,433092.4
++1 puesto de taller,22,Norte,539011.4
++1 puesto de taller,22,Sur,334233.7
++1 puesto de taller,23,Centro,446581.7
++1 puesto de taller,23,Norte,506953.4
++1 puesto de taller,23,Sur,367310.8
++1 puesto de taller,24,Centro,433450.1
++1 puesto de taller,24,Norte,528938.1
++1 puesto de taller,24,Sur,359964.3
++1 puesto de taller,25,Centro,459299.0
++1 puesto de taller,25,Norte,491179.4
++1 puesto de taller,25,Sur,379157.9
++1 puesto de taller,26,Centro,467449.7
++1 puesto de taller,26,Norte,501415.2
++1 puesto de taller,26,Sur,354686.6
++1 puesto de taller,27,Centro,428186.2
++1 puesto de taller,27,Norte,507536.8
++1 puesto de taller,27,Sur,395414.7
++1 puesto de taller,28,Centro,388717.1
++1 puesto de taller,28,Norte,435470.8
++1 puesto de taller,28,Sur,309594.6
++1 puesto de taller,29,Centro,449424.0
++1 puesto de taller,29,Norte,522558.2
++1 puesto de taller,29,Sur,370050.0
++1 puesto de taller,30,Centro,464500.6
++1 puesto de taller,30,Norte,502504.2
++1 puesto de taller,30,Sur,385591.9
++1 puesto de taller,31,Centro,431268.2
++1 puesto de taller,31,Norte,481541.4
++1 puesto de taller,31,Sur,326949.3
++1 puesto de taller,32,Centro,416312.6
++1 puesto de taller,32,Norte,522075.8
++1 puesto de taller,32,Sur,343595.2
++1 puesto de taller,33,Centro,393125.4
++1 puesto de taller,33,Norte,432937.6
++1 puesto de taller,33,Sur,338117.7
++1 puesto de taller,34,Centro,392300.6
++1 puesto de taller,34,Norte,465112.4
++1 puesto de taller,34,Sur,362865.9
++1 puesto de taller,35,Centro,445252.8
++1 puesto de taller,35,Norte,457643.3
++1 puesto de taller,35,Sur,331871.6
++1 puesto de taller,36,Centro,460559.1
++1 puesto de taller,36,Norte,464166.7
++1 puesto de taller,36,Sur,383553.2
++1 puesto de taller,37,Centro,431667.4
++1 puesto de taller,37,Norte,503407.8
++1 puesto de taller,37,Sur,383760.1
++1 puesto de taller,38,Centro,438388.7
++1 puesto de taller,38,Norte,456233.6
++1 puesto de taller,38,Sur,342324.5
++1 puesto de taller,39,Centro,421871.6
++1 puesto de taller,39,Norte,473164.3
++1 puesto de taller,39,Sur,387472.1
++1 puesto de taller,40,Centro,398111.4
++1 puesto de taller,40,Norte,490726.9
++1 puesto de taller,40,Sur,334925.1
++1 puesto de taller,41,Centro,386325.2
++1 puesto de taller,41,Norte,405536.5
++1 puesto de taller,41,Sur,345731.4
++1 puesto de taller,42,Centro,430221.9
++1 puesto de taller,42,Norte,511400.4
++1 puesto de taller,42,Sur,248190.0
++1 puesto de taller,43,Centro,439571.2
++1 puesto de taller,43,Norte,409576.4
++1 puesto de taller,43,Sur,354950.6
++1 puesto de taller,44,Centro,433019.1
++1 puesto de taller,44,Norte,479383.7
++1 puesto de taller,44,Sur,343157.7
++1 puesto de taller,45,Centro,407911.2
++1 puesto de taller,45,Norte,513815.4
++1 puesto de taller,45,Sur,374565.9
++1 puesto de taller,46,Centro,462376.3
++1 puesto de taller,46,Norte,507401.4
++1 puesto de taller,46,Sur,362924.2
++1 puesto de taller,47,Centro,439394.3
++1 puesto de taller,47,Norte,492145.1
++1 puesto de taller,47,Sur,359288.9
++1 puesto de taller,48,Centro,435460.4
++1 puesto de taller,48,Norte,438210.9
++1 puesto de taller,48,Sur,333547.0
++1 puesto de taller,49,Centro,436849.1
++1 puesto de taller,49,Norte,518595.3
++1 puesto de taller,49,Sur,315847.2
++1 puesto de taller,50,Centro,436420.2
++1 puesto de taller,50,Norte,531534.0
++1 puesto de taller,50,Sur,354546.0
++1 puesto de taller,51,Centro,381901.7
++1 puesto de taller,51,Norte,500937.5
++1 puesto de taller,51,Sur,367749.8
++1 puesto de taller,52,Centro,428114.2
++1 puesto de taller,52,Norte,524079.8
++1 puesto de taller,52,Sur,352996.7
++1 puesto de taller,53,Centro,416405.4
++1 puesto de taller,53,Norte,498787.7
++1 puesto de taller,53,Sur,367529.6
++1 puesto de taller,54,Centro,452862.2
++1 puesto de taller,54,Norte,542214.3
++1 puesto de taller,54,Sur,385282.8
++1 puesto de taller,55,Centro,450765.8
++1 puesto de taller,55,Norte,500549.7
++1 puesto de taller,55,Sur,300329.8
++1 puesto de taller,56,Centro,436003.7
++1 puesto de taller,56,Norte,538388.0
++1 puesto de taller,56,Sur,344156.8
++1 puesto de taller,57,Centro,457321.4
++1 puesto de taller,57,Norte,473677.0
++1 puesto de taller,57,Sur,381638.5
++1 puesto de taller,58,Centro,454353.0
++1 puesto de taller,58,Norte,498299.5
++1 puesto de taller,58,Sur,360053.6
++1 puesto de taller,59,Centro,436824.5
++1 puesto de taller,59,Norte,518168.8
++1 puesto de taller,59,Sur,372937.5
++1 puesto de taller,60,Centro,408982.8
++1 puesto de taller,60,Norte,453017.8
++1 puesto de taller,60,Sur,374147.8
++1 puesto de taller,61,Centro,459759.4
++1 puesto de taller,61,Norte,531665.8
++1 puesto de taller,61,Sur,388190.4
++1 puesto de taller,62,Centro,429131.5
++1 puesto de taller,62,Norte,510872.6
++1 puesto de taller,62,Sur,374619.7
++1 puesto de taller,63,Centro,415132.2
++1 puesto de taller,63,Norte,406190.8
++1 puesto de taller,63,Sur,354408.6
++1 puesto de taller,64,Centro,386969.7
++1 puesto de taller,64,Norte,489136.1
++1 puesto de taller,64,Sur,380255.2
++1 puesto de taller,65,Centro,369513.4
++1 puesto de taller,65,Norte,502506.5
++1 puesto de taller,65,Sur,343272.6
++1 puesto de taller,66,Centro,430106.8
++1 puesto de taller,66,Norte,502592.1
++1 puesto de taller,66,Sur,363499.7
++1 puesto de taller,67,Centro,457256.9
++1 puesto de taller,67,Norte,525444.5
++1 puesto de taller,67,Sur,388455.5
++1 puesto de taller,68,Centro,460801.1
++1 puesto de taller,68,Norte,507945.6
++1 puesto de taller,68,Sur,357473.9
++1 puesto de taller,69,Centro,379507.3
++1 puesto de taller,69,Norte,462730.4
++1 puesto de taller,69,Sur,308013.4
++1 puesto de taller,70,Centro,415913.7
++1 puesto de taller,70,Norte,471285.4
++1 puesto de taller,70,Sur,370550.0
++1 puesto de taller,71,Centro,440716.5
++1 puesto de taller,71,Norte,472956.1
++1 puesto de taller,71,Sur,339350.3
++1 puesto de taller,72,Centro,439661.4
++1 puesto de taller,72,Norte,459521.4
++1 puesto de taller,72,Sur,372235.8
++1 puesto de taller,73,Centro,439282.5
++1 puesto de taller,73,Norte,486610.5
++1 puesto de taller,73,Sur,325622.2
++1 puesto de taller,74,Centro,449926.8
++1 puesto de taller,74,Norte,519470.7
++1 puesto de taller,74,Sur,372164.9
++1 puesto de taller,75,Centro,390679.6
++1 puesto de taller,75,Norte,482493.3
++1 puesto de taller,75,Sur,357383.2
++1 puesto de taller,76,Centro,465319.4
++1 puesto de taller,76,Norte,447173.1
++1 puesto de taller,76,Sur,330786.4
++1 puesto de taller,77,Centro,447440.9
++1 puesto de taller,77,Norte,487649.1
++1 puesto de taller,77,Sur,352557.8
++1 puesto de taller,78,Centro,408808.0
++1 puesto de taller,78,Norte,497832.4
++1 puesto de taller,78,Sur,376221.8
++1 puesto de taller,79,Centro,427269.6
++1 puesto de taller,79,Norte,480849.3
++1 puesto de taller,79,Sur,324962.4
++1 puesto de taller,80,Centro,432687.9
++1 puesto de taller,80,Norte,517134.9
++1 puesto de taller,80,Sur,344271.8
++1 puesto de taller,81,Centro,424901.1
++1 puesto de taller,81,Norte,458141.6
++1 puesto de taller,81,Sur,372174.8
++1 puesto de taller,82,Centro,415486.3
++1 puesto de taller,82,Norte,481685.6
++1 puesto de taller,82,Sur,364151.8
++1 puesto de taller,83,Centro,416889.9
++1 puesto de taller,83,Norte,420938.9
++1 puesto de taller,83,Sur,343079.2
++1 puesto de taller,84,Centro,417299.2
++1 puesto de taller,84,Norte,516799.5
++1 puesto de taller,84,Sur,362794.0
++1 puesto de taller,85,Centro,399742.6
++1 puesto de taller,85,Norte,454625.1
++1 puesto de taller,85,Sur,276051.9
++1 puesto de taller,86,Centro,422351.1
++1 puesto de taller,86,Norte,513637.7
++1 puesto de taller,86,Sur,375351.7
++1 puesto de taller,87,Centro,332992.3
++1 puesto de taller,87,Norte,452885.2
++1 puesto de taller,87,Sur,361117.0
++1 puesto de taller,88,Centro,400703.5
++1 puesto de taller,88,Norte,513751.0
++1 puesto de taller,88,Sur,348176.7
++1 puesto de taller,89,Centro,456563.7
++1 puesto de taller,89,Norte,392534.7
++1 puesto de taller,89,Sur,376899.2
++1 puesto de taller,90,Centro,396437.0
++1 puesto de taller,90,Norte,451693.8
++1 puesto de taller,90,Sur,325803.1
++1 puesto de taller,91,Centro,415504.5
++1 puesto de taller,91,Norte,420147.2
++1 puesto de taller,91,Sur,359712.5
++1 puesto de taller,92,Centro,428985.6
++1 puesto de taller,92,Norte,504690.5
++1 puesto de taller,92,Sur,363280.8
++1 puesto de taller,93,Centro,419299.2
++1 puesto de taller,93,Norte,492013.6
++1 puesto de taller,93,Sur,338720.7
++1 puesto de taller,94,Centro,405812.9
++1 puesto de taller,94,Norte,451266.3
++1 puesto de taller,94,Sur,370570.5
++1 puesto de taller,95,Centro,409237.3
++1 puesto de taller,95,Norte,532762.9
++1 puesto de taller,95,Sur,399395.5
++1 puesto de taller,96,Centro,424508.5
++1 puesto de taller,96,Norte,457369.5
++1 puesto de taller,96,Sur,328203.1
++1 puesto de taller,97,Centro,448367.5
++1 puesto de taller,97,Norte,517792.2
++1 puesto de taller,97,Sur,336159.6
++1 puesto de taller,98,Centro,459553.1
++1 puesto de taller,98,Norte,480993.7
++1 puesto de taller,98,Sur,344088.5
++1 puesto de taller,99,Centro,424765.4
++1 puesto de taller,99,Norte,451953.2
++1 puesto de taller,99,Sur,349559.1
++1 puesto de taller,100,Centro,460655.0
++1 puesto de taller,100,Norte,498299.2
++1 puesto de taller,100,Sur,370457.2
++1 puesto de taller,101,Centro,356392.0
++1 puesto de taller,101,Norte,426019.3
++1 puesto de taller,101,Sur,346231.8
++1 puesto de taller,102,Centro,425445.9
++1 puesto de taller,102,Norte,490962.9
++1 puesto de taller,102,Sur,311286.3
++1 puesto de taller,103,Centro,404589.2
++1 puesto de taller,103,Norte,538152.1
++1 puesto de taller,103,Sur,389152.3
++1 puesto de taller,104,Centro,383631.0
++1 puesto de taller,104,Norte,530063.6
++1 puesto de taller,104,Sur,363556.5
++1 puesto de taller,105,Centro,418105.3
++1 puesto de taller,105,Norte,478294.2
++1 puesto de taller,105,Sur,365050.3
++1 puesto de taller,106,Centro,426587.9
++1 puesto de taller,106,Norte,531576.7
++1 puesto de taller,106,Sur,360940.9
++1 puesto de taller,107,Centro,454608.6
++1 puesto de taller,107,Norte,492741.4
++1 puesto de taller,107,Sur,379218.5
++1 puesto de taller,108,Centro,432940.2
++1 puesto de taller,108,Norte,466951.6
++1 puesto de taller,108,Sur,363748.0
++1 puesto de taller,109,Centro,443306.7
++1 puesto de taller,109,Norte,471357.0
++1 puesto de taller,109,Sur,380264.9
++1 puesto de taller,110,Centro,388467.7
++1 puesto de taller,110,Norte,497120.7
++1 puesto de taller,110,Sur,356226.0
++1 puesto de taller,111,Centro,397031.6
++1 puesto de taller,111,Norte,470649.3
++1 puesto de taller,111,Sur,370856.1
++1 puesto de taller,112,Centro,452980.9
++1 puesto de taller,112,Norte,473861.9
++1 puesto de taller,112,Sur,354400.8
++1 puesto de taller,113,Centro,434109.0
++1 puesto de taller,113,Norte,446683.2
++1 puesto de taller,113,Sur,389799.6
++1 puesto de taller,114,Centro,429339.8
++1 puesto de taller,114,Norte,438303.8
++1 puesto de taller,114,Sur,350213.4
++1 puesto de taller,115,Centro,434242.3
++1 puesto de taller,115,Norte,521010.8
++1 puesto de taller,115,Sur,349684.2
++1 puesto de taller,116,Centro,382418.5
++1 puesto de taller,116,Norte,495539.0
++1 puesto de taller,116,Sur,344822.6
++1 puesto de taller,117,Centro,424397.6
++1 puesto de taller,117,Norte,477127.6
++1 puesto de taller,117,Sur,295571.2
++1 puesto de taller,118,Centro,410041.0
++1 puesto de taller,118,Norte,472093.7
++1 puesto de taller,118,Sur,332226.5
++1 puesto de taller,119,Centro,440358.5
++1 puesto de taller,119,Norte,513798.6
++1 puesto de taller,119,Sur,334435.5
++1 puesto de taller,120,Centro,376960.4
++1 puesto de taller,120,Norte,500116.7
++1 puesto de taller,120,Sur,365734.8
++1 puesto de taller,121,Centro,374762.4
++1 puesto de taller,121,Norte,472186.8
++1 puesto de taller,121,Sur,337859.6
++1 puesto de taller,122,Centro,439048.0
++1 puesto de taller,122,Norte,483008.0
++1 puesto de taller,122,Sur,367534.6
++1 puesto de taller,123,Centro,412073.9
++1 puesto de taller,123,Norte,480527.2
++1 puesto de taller,123,Sur,377193.5
++1 puesto de taller,124,Centro,401910.9
++1 puesto de taller,124,Norte,542108.7
++1 puesto de taller,124,Sur,364684.3
++1 puesto de taller,125,Centro,406077.1
++1 puesto de taller,125,Norte,504741.2
++1 puesto de taller,125,Sur,369910.7
++1 puesto de taller,126,Centro,385091.9
++1 puesto de taller,126,Norte,501326.5
++1 puesto de taller,126,Sur,345683.3
++1 puesto de taller,127,Centro,419746.5
++1 puesto de taller,127,Norte,527215.3
++1 puesto de taller,127,Sur,337357.3
++1 puesto de taller,128,Centro,422337.0
++1 puesto de taller,128,Norte,506136.1
++1 puesto de taller,128,Sur,346146.4
++1 puesto de taller,129,Centro,435227.5
++1 puesto de taller,129,Norte,471950.2
++1 puesto de taller,129,Sur,256083.9
++1 puesto de taller,130,Centro,448386.5
++1 puesto de taller,130,Norte,516488.0
++1 puesto de taller,130,Sur,359384.2
++1 puesto de taller,131,Centro,455483.8
++1 puesto de taller,131,Norte,501918.3
++1 puesto de taller,131,Sur,346596.7
++1 puesto de taller,132,Centro,413404.2
++1 puesto de taller,132,Norte,488291.4
++1 puesto de taller,132,Sur,378403.9
++1 puesto de taller,133,Centro,439102.4
++1 puesto de taller,133,Norte,496609.3
++1 puesto de taller,133,Sur,366986.1
++1 puesto de taller,134,Centro,424201.9
++1 puesto de taller,134,Norte,396074.0
++1 puesto de taller,134,Sur,376177.2
++1 puesto de taller,135,Centro,390125.9
++1 puesto de taller,135,Norte,524100.8
++1 puesto de taller,135,Sur,340014.9
++1 puesto de taller,136,Centro,382937.6
++1 puesto de taller,136,Norte,503906.2
++1 puesto de taller,136,Sur,360957.4
++1 puesto de taller,137,Centro,335811.5
++1 puesto de taller,137,Norte,417200.0
++1 puesto de taller,137,Sur,381313.2
++1 puesto de taller,138,Centro,357934.2
++1 puesto de taller,138,Norte,452193.5
++1 puesto de taller,138,Sur,366612.4
++1 puesto de taller,139,Centro,388652.7
++1 puesto de taller,139,Norte,489080.1
++1 puesto de taller,139,Sur,336308.6
++1 puesto de taller,140,Centro,426542.0
++1 puesto de taller,140,Norte,508855.3
++1 puesto de taller,140,Sur,324410.2
++1 puesto de taller,141,Centro,417917.8
++1 puesto de taller,141,Norte,520443.2
++1 puesto de taller,141,Sur,335962.2
++1 puesto de taller,142,Centro,460159.6
++1 puesto de taller,142,Norte,402497.2
++1 puesto de taller,142,Sur,325041.2
++1 puesto de taller,143,Centro,432634.2
++1 puesto de taller,143,Norte,507738.7
++1 puesto de taller,143,Sur,382748.6
++1 puesto de taller,144,Centro,426077.1
++1 puesto de taller,144,Norte,444381.7
++1 puesto de taller,144,Sur,376426.3
++1 puesto de taller,145,Centro,449405.4
++1 puesto de taller,145,Norte,500705.6
++1 puesto de taller,145,Sur,381585.2
++1 puesto de taller,146,Centro,425724.4
++1 puesto de taller,146,Norte,473956.4
++1 puesto de taller,146,Sur,349423.4
++1 puesto de taller,147,Centro,454499.9
++1 puesto de taller,147,Norte,429404.7
++1 puesto de taller,147,Sur,368471.8
++1 puesto de taller,148,Centro,479698.0
++1 puesto de taller,148,Norte,521804.6
++1 puesto de taller,148,Sur,384267.9
++1 puesto de taller,149,Centro,392249.7
++1 puesto de taller,149,Norte,520049.6
++1 puesto de taller,149,Sur,348076.8
++3 camiones y +1 puesto,0,Centro,472468.0
++3 camiones y +1 puesto,0,Norte,468596.4
++3 camiones y +1 puesto,0,Sur,392674.2
++3 camiones y +1 puesto,1,Centro,495141.8
++3 camiones y +1 puesto,1,Norte,476191.0
++3 camiones y +1 puesto,1,Sur,398647.5
++3 camiones y +1 puesto,2,Centro,501582.2
++3 camiones y +1 puesto,2,Norte,548423.2
++3 camiones y +1 puesto,2,Sur,413059.7
++3 camiones y +1 puesto,3,Centro,446990.2
++3 camiones y +1 puesto,3,Norte,516500.1
++3 camiones y +1 puesto,3,Sur,393089.6
++3 camiones y +1 puesto,4,Centro,405835.6
++3 camiones y +1 puesto,4,Norte,518752.7
++3 camiones y +1 puesto,4,Sur,353615.9
++3 camiones y +1 puesto,5,Centro,477375.8
++3 camiones y +1 puesto,5,Norte,521873.1
++3 camiones y +1 puesto,5,Sur,347556.8
++3 camiones y +1 puesto,6,Centro,483614.8
++3 camiones y +1 puesto,6,Norte,510138.0
++3 camiones y +1 puesto,6,Sur,327156.8
++3 camiones y +1 puesto,7,Centro,483502.0
++3 camiones y +1 puesto,7,Norte,501962.8
++3 camiones y +1 puesto,7,Sur,368478.9
++3 camiones y +1 puesto,8,Centro,510415.1
++3 camiones y +1 puesto,8,Norte,530198.8
++3 camiones y +1 puesto,8,Sur,354410.4
++3 camiones y +1 puesto,9,Centro,444835.4
++3 camiones y +1 puesto,9,Norte,510078.9
++3 camiones y +1 puesto,9,Sur,328292.9
++3 camiones y +1 puesto,10,Centro,459459.0
++3 camiones y +1 puesto,10,Norte,439915.2
++3 camiones y +1 puesto,10,Sur,383356.0
++3 camiones y +1 puesto,11,Centro,490178.0
++3 camiones y +1 puesto,11,Norte,497550.2
++3 camiones y +1 puesto,11,Sur,407710.8
++3 camiones y +1 puesto,12,Centro,474439.4
++3 camiones y +1 puesto,12,Norte,521409.5
++3 camiones y +1 puesto,12,Sur,402496.1
++3 camiones y +1 puesto,13,Centro,487261.8
++3 camiones y +1 puesto,13,Norte,436381.9
++3 camiones y +1 puesto,13,Sur,390868.5
++3 camiones y +1 puesto,14,Centro,477220.1
++3 camiones y +1 puesto,14,Norte,446726.8
++3 camiones y +1 puesto,14,Sur,408225.1
++3 camiones y +1 puesto,15,Centro,424649.9
++3 camiones y +1 puesto,15,Norte,546347.5
++3 camiones y +1 puesto,15,Sur,363768.8
++3 camiones y +1 puesto,16,Centro,483591.8
++3 camiones y +1 puesto,16,Norte,430635.5
++3 camiones y +1 puesto,16,Sur,391114.4
++3 camiones y +1 puesto,17,Centro,481344.5
++3 camiones y +1 puesto,17,Norte,505478.0
++3 camiones y +1 puesto,17,Sur,435060.2
++3 camiones y +1 puesto,18,Centro,467449.9
++3 camiones y +1 puesto,18,Norte,515297.8
++3 camiones y +1 puesto,18,Sur,404159.3
++3 camiones y +1 puesto,19,Centro,471704.6
++3 camiones y +1 puesto,19,Norte,514315.6
++3 camiones y +1 puesto,19,Sur,382089.1
++3 camiones y +1 puesto,20,Centro,472076.6
++3 camiones y +1 puesto,20,Norte,501140.4
++3 camiones y +1 puesto,20,Sur,357117.1
++3 camiones y +1 puesto,21,Centro,473067.6
++3 camiones y +1 puesto,21,Norte,478253.2
++3 camiones y +1 puesto,21,Sur,354996.8
++3 camiones y +1 puesto,22,Centro,454819.0
++3 camiones y +1 puesto,22,Norte,541369.7
++3 camiones y +1 puesto,22,Sur,410756.8
++3 camiones y +1 puesto,23,Centro,482545.7
++3 camiones y +1 puesto,23,Norte,511316.7
++3 camiones y +1 puesto,23,Sur,387206.4
++3 camiones y +1 puesto,24,Centro,495990.1
++3 camiones y +1 puesto,24,Norte,463797.1
++3 camiones y +1 puesto,24,Sur,372059.1
++3 camiones y +1 puesto,25,Centro,497149.6
++3 camiones y +1 puesto,25,Norte,500874.6
++3 camiones y +1 puesto,25,Sur,417129.1
++3 camiones y +1 puesto,26,Centro,489376.2
++3 camiones y +1 puesto,26,Norte,458503.9
++3 camiones y +1 puesto,26,Sur,403114.9
++3 camiones y +1 puesto,27,Centro,479401.0
++3 camiones y +1 puesto,27,Norte,496285.5
++3 camiones y +1 puesto,27,Sur,392443.3
++3 camiones y +1 puesto,28,Centro,487733.8
++3 camiones y +1 puesto,28,Norte,468539.6
++3 camiones y +1 puesto,28,Sur,431750.9
++3 camiones y +1 puesto,29,Centro,464375.0
++3 camiones y +1 puesto,29,Norte,453795.0
++3 camiones y +1 puesto,29,Sur,405870.2
++3 camiones y +1 puesto,30,Centro,443333.0
++3 camiones y +1 puesto,30,Norte,519563.0
++3 camiones y +1 puesto,30,Sur,409435.0
++3 camiones y +1 puesto,31,Centro,481469.4
++3 camiones y +1 puesto,31,Norte,538284.4
++3 camiones y +1 puesto,31,Sur,405166.2
++3 camiones y +1 puesto,32,Centro,473312.2
++3 camiones y +1 puesto,32,Norte,474021.5
++3 camiones y +1 puesto,32,Sur,393854.8
++3 camiones y +1 puesto,33,Centro,477222.3
++3 camiones y +1 puesto,33,Norte,456639.1
++3 camiones y +1 puesto,33,Sur,395927.1
++3 camiones y +1 puesto,34,Centro,390696.6
++3 camiones y +1 puesto,34,Norte,510742.0
++3 camiones y +1 puesto,34,Sur,381097.5
++3 camiones y +1 puesto,35,Centro,499237.8
++3 camiones y +1 puesto,35,Norte,497492.2
++3 camiones y +1 puesto,35,Sur,345533.5
++3 camiones y +1 puesto,36,Centro,502723.1
++3 camiones y +1 puesto,36,Norte,480308.7
++3 camiones y +1 puesto,36,Sur,423738.0
++3 camiones y +1 puesto,37,Centro,492825.5
++3 camiones y +1 puesto,37,Norte,508109.8
++3 camiones y +1 puesto,37,Sur,400999.0
++3 camiones y +1 puesto,38,Centro,447554.4
++3 camiones y +1 puesto,38,Norte,462757.8
++3 camiones y +1 puesto,38,Sur,361049.6
++3 camiones y +1 puesto,39,Centro,418437.9
++3 camiones y +1 puesto,39,Norte,467694.3
++3 camiones y +1 puesto,39,Sur,364101.8
++3 camiones y +1 puesto,40,Centro,498465.1
++3 camiones y +1 puesto,40,Norte,523217.0
++3 camiones y +1 puesto,40,Sur,346150.9
++3 camiones y +1 puesto,41,Centro,441553.9
++3 camiones y +1 puesto,41,Norte,499335.0
++3 camiones y +1 puesto,41,Sur,393248.2
++3 camiones y +1 puesto,42,Centro,420503.8
++3 camiones y +1 puesto,42,Norte,511826.8
++3 camiones y +1 puesto,42,Sur,340725.7
++3 camiones y +1 puesto,43,Centro,500449.3
++3 camiones y +1 puesto,43,Norte,508976.8
++3 camiones y +1 puesto,43,Sur,422381.1
++3 camiones y +1 puesto,44,Centro,475055.7
++3 camiones y +1 puesto,44,Norte,530641.4
++3 camiones y +1 puesto,44,Sur,331800.2
++3 camiones y +1 puesto,45,Centro,495911.2
++3 camiones y +1 puesto,45,Norte,516506.0
++3 camiones y +1 puesto,45,Sur,379205.6
++3 camiones y +1 puesto,46,Centro,483376.3
++3 camiones y +1 puesto,46,Norte,524016.8
++3 camiones y +1 puesto,46,Sur,392807.3
++3 camiones y +1 puesto,47,Centro,446440.6
++3 camiones y +1 puesto,47,Norte,531661.4
++3 camiones y +1 puesto,47,Sur,385474.6
++3 camiones y +1 puesto,48,Centro,486964.9
++3 camiones y +1 puesto,48,Norte,490620.2
++3 camiones y +1 puesto,48,Sur,370132.4
++3 camiones y +1 puesto,49,Centro,460883.0
++3 camiones y +1 puesto,49,Norte,484640.5
++3 camiones y +1 puesto,49,Sur,391316.0
++3 camiones y +1 puesto,50,Centro,506206.8
++3 camiones y +1 puesto,50,Norte,428001.3
++3 camiones y +1 puesto,50,Sur,352711.3
++3 camiones y +1 puesto,51,Centro,404243.8
++3 camiones y +1 puesto,51,Norte,505060.2
++3 camiones y +1 puesto,51,Sur,360672.8
++3 camiones y +1 puesto,52,Centro,478726.0
++3 camiones y +1 puesto,52,Norte,526291.5
++3 camiones y +1 puesto,52,Sur,383225.4
++3 camiones y +1 puesto,53,Centro,479840.6
++3 camiones y +1 puesto,53,Norte,532674.2
++3 camiones y +1 puesto,53,Sur,390280.1
++3 camiones y +1 puesto,54,Centro,483832.2
++3 camiones y +1 puesto,54,Norte,506189.9
++3 camiones y +1 puesto,54,Sur,393411.0
++3 camiones y +1 puesto,55,Centro,510219.8
++3 camiones y +1 puesto,55,Norte,480641.9
++3 camiones y +1 puesto,55,Sur,381435.6
++3 camiones y +1 puesto,56,Centro,514198.8
++3 camiones y +1 puesto,56,Norte,543036.7
++3 camiones y +1 puesto,56,Sur,385364.7
++3 camiones y +1 puesto,57,Centro,395101.5
++3 camiones y +1 puesto,57,Norte,531292.3
++3 camiones y +1 puesto,57,Sur,396516.9
++3 camiones y +1 puesto,58,Centro,467986.8
++3 camiones y +1 puesto,58,Norte,504217.2
++3 camiones y +1 puesto,58,Sur,370228.6
++3 camiones y +1 puesto,59,Centro,488057.1
++3 camiones y +1 puesto,59,Norte,462495.7
++3 camiones y +1 puesto,59,Sur,408388.9
++3 camiones y +1 puesto,60,Centro,447114.5
++3 camiones y +1 puesto,60,Norte,523089.3
++3 camiones y +1 puesto,60,Sur,372722.0
++3 camiones y +1 puesto,61,Centro,506296.2
++3 camiones y +1 puesto,61,Norte,489490.1
++3 camiones y +1 puesto,61,Sur,403859.8
++3 camiones y +1 puesto,62,Centro,476872.7
++3 camiones y +1 puesto,62,Norte,535071.3
++3 camiones y +1 puesto,62,Sur,408399.4
++3 camiones y +1 puesto,63,Centro,505196.3
++3 camiones y +1 puesto,63,Norte,538063.9
++3 camiones y +1 puesto,63,Sur,410330.9
++3 camiones y +1 puesto,64,Centro,388738.4
++3 camiones y +1 puesto,64,Norte,448263.6
++3 camiones y +1 puesto,64,Sur,331516.1
++3 camiones y +1 puesto,65,Centro,450756.3
++3 camiones y +1 puesto,65,Norte,530123.4
++3 camiones y +1 puesto,65,Sur,408000.3
++3 camiones y +1 puesto,66,Centro,408015.1
++3 camiones y +1 puesto,66,Norte,521588.6
++3 camiones y +1 puesto,66,Sur,338813.7
++3 camiones y +1 puesto,67,Centro,510687.3
++3 camiones y +1 puesto,67,Norte,516391.3
++3 camiones y +1 puesto,67,Sur,424597.6
++3 camiones y +1 puesto,68,Centro,473874.8
++3 camiones y +1 puesto,68,Norte,451131.2
++3 camiones y +1 puesto,68,Sur,400217.3
++3 camiones y +1 puesto,69,Centro,468400.0
++3 camiones y +1 puesto,69,Norte,461824.2
++3 camiones y +1 puesto,69,Sur,364559.6
++3 camiones y +1 puesto,70,Centro,461705.3
++3 camiones y +1 puesto,70,Norte,513690.4
++3 camiones y +1 puesto,70,Sur,413823.4
++3 camiones y +1 puesto,71,Centro,500372.2
++3 camiones y +1 puesto,71,Norte,513811.9
++3 camiones y +1 puesto,71,Sur,434065.0
++3 camiones y +1 puesto,72,Centro,454496.3
++3 camiones y +1 puesto,72,Norte,513050.0
++3 camiones y +1 puesto,72,Sur,434678.4
++3 camiones y +1 puesto,73,Centro,484667.4
++3 camiones y +1 puesto,73,Norte,396102.5
++3 camiones y +1 puesto,73,Sur,382287.8
++3 camiones y +1 puesto,74,Centro,499458.2
++3 camiones y +1 puesto,74,Norte,464007.9
++3 camiones y +1 puesto,74,Sur,391611.4
++3 camiones y +1 puesto,75,Centro,423541.9
++3 camiones y +1 puesto,75,Norte,532043.4
++3 camiones y +1 puesto,75,Sur,376426.8
++3 camiones y +1 puesto,76,Centro,509196.8
++3 camiones y +1 puesto,76,Norte,425820.8
++3 camiones y +1 puesto,76,Sur,373486.9
++3 camiones y +1 puesto,77,Centro,439000.6
++3 camiones y +1 puesto,77,Norte,527313.0
++3 camiones y +1 puesto,77,Sur,387826.0
++3 camiones y +1 puesto,78,Centro,450374.8
++3 camiones y +1 puesto,78,Norte,512553.6
++3 camiones y +1 puesto,78,Sur,355118.0
++3 camiones y +1 puesto,79,Centro,455600.4
++3 camiones y +1 puesto,79,Norte,454549.5
++3 camiones y +1 puesto,79,Sur,343852.0
++3 camiones y +1 puesto,80,Centro,500922.0
++3 camiones y +1 puesto,80,Norte,454402.2
++3 camiones y +1 puesto,80,Sur,377917.9
++3 camiones y +1 puesto,81,Centro,465164.8
++3 camiones y +1 puesto,81,Norte,472573.1
++3 camiones y +1 puesto,81,Sur,360003.4
++3 camiones y +1 puesto,82,Centro,460765.2
++3 camiones y +1 puesto,82,Norte,428176.8
++3 camiones y +1 puesto,82,Sur,428207.8
++3 camiones y +1 puesto,83,Centro,469505.3
++3 camiones y +1 puesto,83,Norte,526971.6
++3 camiones y +1 puesto,83,Sur,364240.3
++3 camiones y +1 puesto,84,Centro,427235.5
++3 camiones y +1 puesto,84,Norte,526222.7
++3 camiones y +1 puesto,84,Sur,378994.2
++3 camiones y +1 puesto,85,Centro,502259.5
++3 camiones y +1 puesto,85,Norte,527558.1
++3 camiones y +1 puesto,85,Sur,408957.0
++3 camiones y +1 puesto,86,Centro,465675.5
++3 camiones y +1 puesto,86,Norte,500243.1
++3 camiones y +1 puesto,86,Sur,387106.4
++3 camiones y +1 puesto,87,Centro,415499.3
++3 camiones y +1 puesto,87,Norte,502176.2
++3 camiones y +1 puesto,87,Sur,416136.4
++3 camiones y +1 puesto,88,Centro,459009.3
++3 camiones y +1 puesto,88,Norte,527076.8
++3 camiones y +1 puesto,88,Sur,406400.2
++3 camiones y +1 puesto,89,Centro,439635.0
++3 camiones y +1 puesto,89,Norte,478728.2
++3 camiones y +1 puesto,89,Sur,417461.0
++3 camiones y +1 puesto,90,Centro,439409.7
++3 camiones y +1 puesto,90,Norte,502871.8
++3 camiones y +1 puesto,90,Sur,393319.3
++3 camiones y +1 puesto,91,Centro,423395.3
++3 camiones y +1 puesto,91,Norte,451787.6
++3 camiones y +1 puesto,91,Sur,401473.0
++3 camiones y +1 puesto,92,Centro,483668.7
++3 camiones y +1 puesto,92,Norte,526562.2
++3 camiones y +1 puesto,92,Sur,405259.8
++3 camiones y +1 puesto,93,Centro,449606.3
++3 camiones y +1 puesto,93,Norte,523184.9
++3 camiones y +1 puesto,93,Sur,378304.6
++3 camiones y +1 puesto,94,Centro,471933.5
++3 camiones y +1 puesto,94,Norte,482303.3
++3 camiones y +1 puesto,94,Sur,403719.9
++3 camiones y +1 puesto,95,Centro,421416.6
++3 camiones y +1 puesto,95,Norte,450029.5
++3 camiones y +1 puesto,95,Sur,424664.3
++3 camiones y +1 puesto,96,Centro,485001.5
++3 camiones y +1 puesto,96,Norte,529673.1
++3 camiones y +1 puesto,96,Sur,418030.2
++3 camiones y +1 puesto,97,Centro,465564.9
++3 camiones y +1 puesto,97,Norte,477071.3
++3 camiones y +1 puesto,97,Sur,391117.3
++3 camiones y +1 puesto,98,Centro,484697.6
++3 camiones y +1 puesto,98,Norte,471011.5
++3 camiones y +1 puesto,98,Sur,379038.4
++3 camiones y +1 puesto,99,Centro,430094.5
++3 camiones y +1 puesto,99,Norte,521380.0
++3 camiones y +1 puesto,99,Sur,398208.6
++3 camiones y +1 puesto,100,Centro,493320.7
++3 camiones y +1 puesto,100,Norte,517019.5
++3 camiones y +1 puesto,100,Sur,396497.3
++3 camiones y +1 puesto,101,Centro,432862.1
++3 camiones y +1 puesto,101,Norte,496818.9
++3 camiones y +1 puesto,101,Sur,411486.2
++3 camiones y +1 puesto,102,Centro,440577.7
++3 camiones y +1 puesto,102,Norte,406397.8
++3 camiones y +1 puesto,102,Sur,390069.2
++3 camiones y +1 puesto,103,Centro,429470.8
++3 camiones y +1 puesto,103,Norte,544843.7
++3 camiones y +1 puesto,103,Sur,422557.0
++3 camiones y +1 puesto,104,Centro,491471.5
++3 camiones y +1 puesto,104,Norte,545638.1
++3 camiones y +1 puesto,104,Sur,392979.9
++3 camiones y +1 puesto,105,Centro,432240.7
++3 camiones y +1 puesto,105,Norte,514964.7
++3 camiones y +1 puesto,105,Sur,396036.2
++3 camiones y +1 puesto,106,Centro,463808.5
++3 camiones y +1 puesto,106,Norte,520767.8
++3 camiones y +1 puesto,106,Sur,384387.8
++3 camiones y +1 puesto,107,Centro,463011.3
++3 camiones y +1 puesto,107,Norte,497279.3
++3 camiones y +1 puesto,107,Sur,427711.9
++3 camiones y +1 puesto,108,Centro,457615.8
++3 camiones y +1 puesto,108,Norte,439642.6
++3 camiones y +1 puesto,108,Sur,387291.8
++3 camiones y +1 puesto,109,Centro,511611.4
++3 camiones y +1 puesto,109,Norte,464884.9
++3 camiones y +1 puesto,109,Sur,411327.0
++3 camiones y +1 puesto,110,Centro,365995.1
++3 camiones y +1 puesto,110,Norte,533783.5
++3 camiones y +1 puesto,110,Sur,400816.1
++3 camiones y +1 puesto,111,Centro,479479.0
++3 camiones y +1 puesto,111,Norte,495864.7
++3 camiones y +1 puesto,111,Sur,407295.0
++3 camiones y +1 puesto,112,Centro,459731.1
++3 camiones y +1 puesto,112,Norte,432418.9
++3 camiones y +1 puesto,112,Sur,428794.9
++3 camiones y +1 puesto,113,Centro,473934.7
++3 camiones y +1 puesto,113,Norte,530518.6
++3 camiones y +1 puesto,113,Sur,380097.5
++3 camiones y +1 puesto,114,Centro,478977.5
++3 camiones y +1 puesto,114,Norte,473444.1
++3 camiones y +1 puesto,114,Sur,384033.7
++3 camiones y +1 puesto,115,Centro,485934.2
++3 camiones y +1 puesto,115,Norte,526463.0
++3 camiones y +1 puesto,115,Sur,382929.8
++3 camiones y +1 puesto,116,Centro,466811.4
++3 camiones y +1 puesto,116,Norte,512550.5
++3 camiones y +1 puesto,116,Sur,365549.1
++3 camiones y +1 puesto,117,Centro,450249.3
++3 camiones y +1 puesto,117,Norte,462173.5
++3 camiones y +1 puesto,117,Sur,376694.2
++3 camiones y +1 puesto,118,Centro,398655.9
++3 camiones y +1 puesto,118,Norte,521582.4
++3 camiones y +1 puesto,118,Sur,388740.5
++3 camiones y +1 puesto,119,Centro,413265.8
++3 camiones y +1 puesto,119,Norte,533452.6
++3 camiones y +1 puesto,119,Sur,385438.1
++3 camiones y +1 puesto,120,Centro,460075.4
++3 camiones y +1 puesto,120,Norte,419145.4
++3 camiones y +1 puesto,120,Sur,433402.2
++3 camiones y +1 puesto,121,Centro,452632.8
++3 camiones y +1 puesto,121,Norte,457383.0
++3 camiones y +1 puesto,121,Sur,334467.2
++3 camiones y +1 puesto,122,Centro,491266.2
++3 camiones y +1 puesto,122,Norte,452498.6
++3 camiones y +1 puesto,122,Sur,378034.8
++3 camiones y +1 puesto,123,Centro,493604.9
++3 camiones y +1 puesto,123,Norte,493918.6
++3 camiones y +1 puesto,123,Sur,397772.0
++3 camiones y +1 puesto,124,Centro,393442.8
++3 camiones y +1 puesto,124,Norte,543602.0
++3 camiones y +1 puesto,124,Sur,287628.6
++3 camiones y +1 puesto,125,Centro,474063.1
++3 camiones y +1 puesto,125,Norte,535092.1
++3 camiones y +1 puesto,125,Sur,425221.5
++3 camiones y +1 puesto,126,Centro,449967.6
++3 camiones y +1 puesto,126,Norte,449151.2
++3 camiones y +1 puesto,126,Sur,428283.6
++3 camiones y +1 puesto,127,Centro,435093.0
++3 camiones y +1 puesto,127,Norte,511108.2
++3 camiones y +1 puesto,127,Sur,392951.1
++3 camiones y +1 puesto,128,Centro,449589.9
++3 camiones y +1 puesto,128,Norte,499383.1
++3 camiones y +1 puesto,128,Sur,382356.2
++3 camiones y +1 puesto,129,Centro,479906.2
++3 camiones y +1 puesto,129,Norte,509601.3
++3 camiones y +1 puesto,129,Sur,407309.3
++3 camiones y +1 puesto,130,Centro,474442.7
++3 camiones y +1 puesto,130,Norte,471957.9
++3 camiones y +1 puesto,130,Sur,411415.4
++3 camiones y +1 puesto,131,Centro,468937.9
++3 camiones y +1 puesto,131,Norte,532293.9
++3 camiones y +1 puesto,131,Sur,405161.6
++3 camiones y +1 puesto,132,Centro,479490.4
++3 camiones y +1 puesto,132,Norte,487461.8
++3 camiones y +1 puesto,132,Sur,385660.3
++3 camiones y +1 puesto,133,Centro,411594.3
++3 camiones y +1 puesto,133,Norte,481755.2
++3 camiones y +1 puesto,133,Sur,332051.6
++3 camiones y +1 puesto,134,Centro,447948.2
++3 camiones y +1 puesto,134,Norte,515304.3
++3 camiones y +1 puesto,134,Sur,415797.4
++3 camiones y +1 puesto,135,Centro,460872.5
++3 camiones y +1 puesto,135,Norte,535421.9
++3 camiones y +1 puesto,135,Sur,384605.4
++3 camiones y +1 puesto,136,Centro,442708.9
++3 camiones y +1 puesto,136,Norte,517507.7
++3 camiones y +1 puesto,136,Sur,364101.3
++3 camiones y +1 puesto,137,Centro,444106.8
++3 camiones y +1 puesto,137,Norte,464721.0
++3 camiones y +1 puesto,137,Sur,387586.3
++3 camiones y +1 puesto,138,Centro,421427.9
++3 camiones y +1 puesto,138,Norte,472416.2
++3 camiones y +1 puesto,138,Sur,421781.5
++3 camiones y +1 puesto,139,Centro,441710.8
++3 camiones y +1 puesto,139,Norte,497293.2
++3 camiones y +1 puesto,139,Sur,378724.7
++3 camiones y +1 puesto,140,Centro,490357.3
++3 camiones y +1 puesto,140,Norte,496232.0
++3 camiones y +1 puesto,140,Sur,391065.9
++3 camiones y +1 puesto,141,Centro,402996.9
++3 camiones y +1 puesto,141,Norte,530992.3
++3 camiones y +1 puesto,141,Sur,400871.5
++3 camiones y +1 puesto,142,Centro,441202.0
++3 camiones y +1 puesto,142,Norte,494088.5
++3 camiones y +1 puesto,142,Sur,352793.7
++3 camiones y +1 puesto,143,Centro,498546.1
++3 camiones y +1 puesto,143,Norte,519981.9
++3 camiones y +1 puesto,143,Sur,377240.6
++3 camiones y +1 puesto,144,Centro,492933.5
++3 camiones y +1 puesto,144,Norte,495124.1
++3 camiones y +1 puesto,144,Sur,417894.2
++3 camiones y +1 puesto,145,Centro,433722.8
++3 camiones y +1 puesto,145,Norte,540555.7
++3 camiones y +1 puesto,145,Sur,399128.8
++3 camiones y +1 puesto,146,Centro,488567.0
++3 camiones y +1 puesto,146,Norte,519233.6
++3 camiones y +1 puesto,146,Sur,363255.1
++3 camiones y +1 puesto,147,Centro,477449.7
++3 camiones y +1 puesto,147,Norte,514840.5
++3 camiones y +1 puesto,147,Sur,411314.6
++3 camiones y +1 puesto,148,Centro,485254.7
++3 camiones y +1 puesto,148,Norte,546182.9
++3 camiones y +1 puesto,148,Sur,416527.6
++3 camiones y +1 puesto,149,Centro,478535.2
++3 camiones y +1 puesto,149,Norte,473293.8
++3 camiones y +1 puesto,149,Sur,324765.0
++1 punto de descargue,0,Centro,452674.1
++1 punto de descargue,0,Norte,478082.7
++1 punto de descargue,0,Sur,353781.6
++1 punto de descargue,1,Centro,418576.5
++1 punto de descargue,1,Norte,305521.8
++1 punto de descargue,1,Sur,309756.7
++1 punto de descargue,2,Centro,452970.5
++1 punto de descargue,2,Norte,516199.8
++1 punto de descargue,2,Sur,326749.5
++1 punto de descargue,3,Centro,435425.7
++1 punto de descargue,3,Norte,469202.6
++1 punto de descargue,3,Sur,347260.5
++1 punto de descargue,4,Centro,303062.0
++1 punto de descargue,4,Norte,438773.0
++1 punto de descargue,4,Sur,315962.3
++1 punto de descargue,5,Centro,400995.2
++1 punto de descargue,5,Norte,516699.6
++1 punto de descargue,5,Sur,360363.5
++1 punto de descargue,6,Centro,440490.9
++1 punto de descargue,6,Norte,515283.5
++1 punto de descargue,6,Sur,365529.7
++1 punto de descargue,7,Centro,387999.2
++1 punto de descargue,7,Norte,507892.4
++1 punto de descargue,7,Sur,356028.4
++1 punto de descargue,8,Centro,459009.7
++1 punto de descargue,8,Norte,484617.7
++1 punto de descargue,8,Sur,356917.9
++1 punto de descargue,9,Centro,392661.7
++1 punto de descargue,9,Norte,325267.5
++1 punto de descargue,9,Sur,284029.2
++1 punto de descargue,10,Centro,397769.1
++1 punto de descargue,10,Norte,483119.7
++1 punto de descargue,10,Sur,322077.5
++1 punto de descargue,11,Centro,358474.6
++1 punto de descargue,11,Norte,441232.7
++1 punto de descargue,11,Sur,297633.7
++1 punto de descargue,12,Centro,419774.0
++1 punto de descargue,12,Norte,507164.1
++1 punto de descargue,12,Sur,302742.2
++1 punto de descargue,13,Centro,394750.7
++1 punto de descargue,13,Norte,443126.4
++1 punto de descargue,13,Sur,287296.2
++1 punto de descargue,14,Centro,396280.8
++1 punto de descargue,14,Norte,463946.6
++1 punto de descargue,14,Sur,377823.0
++1 punto de descargue,15,Centro,459240.7
++1 punto de descargue,15,Norte,519869.5
++1 punto de descargue,15,Sur,310592.1
++1 punto de descargue,16,Centro,422331.0
++1 punto de descargue,16,Norte,492242.1
++1 punto de descargue,16,Sur,350793.9
++1 punto de descargue,17,Centro,403948.0
++1 punto de descargue,17,Norte,444559.7
++1 punto de descargue,17,Sur,358682.6
++1 punto de descargue,18,Centro,359345.4
++1 punto de descargue,18,Norte,490195.0
++1 punto de descargue,18,Sur,280770.5
++1 punto de descargue,19,Centro,450615.6
++1 punto de descargue,19,Norte,498725.2
++1 punto de descargue,19,Sur,340650.3
++1 punto de descargue,20,Centro,410294.6
++1 punto de descargue,20,Norte,448899.2
++1 punto de descargue,20,Sur,301774.5
++1 punto de descargue,21,Centro,404962.0
++1 punto de descargue,21,Norte,520521.2
++1 punto de descargue,21,Sur,357837.3
++1 punto de descargue,22,Centro,405427.0
++1 punto de descargue,22,Norte,517915.6
++1 punto de descargue,22,Sur,356910.3
++1 punto de descargue,23,Centro,394704.9
++1 punto de descargue,23,Norte,423437.4
++1 punto de descargue,23,Sur,318997.9
++1 punto de descargue,24,Centro,395699.2
++1 punto de descargue,24,Norte,524200.3
++1 punto de descargue,24,Sur,317349.4
++1 punto de descargue,25,Centro,460692.2
++1 punto de descargue,25,Norte,517686.2
++1 punto de descargue,25,Sur,324831.5
++1 punto de descargue,26,Centro,397234.0
++1 punto de descargue,26,Norte,505392.6
++1 punto de descargue,26,Sur,306643.4
++1 punto de descargue,27,Centro,376344.2
++1 punto de descargue,27,Norte,443497.4
++1 punto de descargue,27,Sur,319427.1
++1 punto de descargue,28,Centro,347252.2
++1 punto de descargue,28,Norte,447105.1
++1 punto de descargue,28,Sur,230416.7
++1 punto de descargue,29,Centro,348757.1
++1 punto de descargue,29,Norte,467104.3
++1 punto de descargue,29,Sur,314686.6
++1 punto de descargue,30,Centro,382032.5
++1 punto de descargue,30,Norte,499282.2
++1 punto de descargue,30,Sur,332057.3
++1 punto de descargue,31,Centro,406246.8
++1 punto de descargue,31,Norte,496167.6
++1 punto de descargue,31,Sur,294921.1
++1 punto de descargue,32,Centro,413008.6
++1 punto de descargue,32,Norte,515444.2
++1 punto de descargue,32,Sur,337955.2
++1 punto de descargue,33,Centro,421231.2
++1 punto de descargue,33,Norte,441228.0
++1 punto de descargue,33,Sur,357262.1
++1 punto de descargue,34,Centro,345488.5
++1 punto de descargue,34,Norte,475964.4
++1 punto de descargue,34,Sur,304842.2
++1 punto de descargue,35,Centro,367272.0
++1 punto de descargue,35,Norte,425391.8
++1 punto de descargue,35,Sur,272641.1
++1 punto de descargue,36,Centro,449817.7
++1 punto de descargue,36,Norte,502511.7
++1 punto de descargue,36,Sur,363600.6
++1 punto de descargue,37,Centro,403817.4
++1 punto de descargue,37,Norte,456659.5
++1 punto de descargue,37,Sur,343446.2
++1 punto de descargue,38,Centro,412930.5
++1 punto de descargue,38,Norte,486885.5
++1 punto de descargue,38,Sur,346532.0
++1 punto de descargue,39,Centro,406188.0
++1 punto de descargue,39,Norte,524576.3
++1 punto de descargue,39,Sur,362113.2
++1 punto de descargue,40,Centro,424805.5
++1 punto de descargue,40,Norte,471424.1
++1 punto de descargue,40,Sur,349053.6
++1 punto de descargue,41,Centro,406485.6
++1 punto de descargue,41,Norte,526558.7
++1 punto de descargue,41,Sur,369665.2
++1 punto de descargue,42,Centro,346329.0
++1 punto de descargue,42,Norte,449956.8
++1 punto de descargue,42,Sur,310010.3
++1 punto de descargue,43,Centro,442563.4
++1 punto de descargue,43,Norte,468549.6
++1 punto de descargue,43,Sur,322201.0
++1 punto de descargue,44,Centro,372248.5
++1 punto de descargue,44,Norte,458875.8
++1 punto de descargue,44,Sur,321146.6
++1 punto de descargue,45,Centro,357505.3
++1 punto de descargue,45,Norte,496072.8
++1 punto de descargue,45,Sur,349146.0
++1 punto de descargue,46,Centro,362754.2
++1 punto de descargue,46,Norte,468135.8
++1 punto de descargue,46,Sur,314206.7
++1 punto de descargue,47,Centro,424352.8
++1 punto de descargue,47,Norte,459682.0
++1 punto de descargue,47,Sur,356340.9
++1 punto de descargue,48,Centro,323885.6
++1 punto de descargue,48,Norte,453162.1
++1 punto de descargue,48,Sur,335283.9
++1 punto de descargue,49,Centro,416279.3
++1 punto de descargue,49,Norte,460679.2
++1 punto de descargue,49,Sur,285391.0
++1 punto de descargue,50,Centro,467840.4
++1 punto de descargue,50,Norte,515515.5
++1 punto de descargue,50,Sur,373855.4
++1 punto de descargue,51,Centro,326562.4
++1 punto de descargue,51,Norte,449659.7
++1 punto de descargue,51,Sur,286298.5
++1 punto de descargue,52,Centro,402489.1
++1 punto de descargue,52,Norte,516363.5
++1 punto de descargue,52,Sur,351136.3
++1 punto de descargue,53,Centro,433975.8
++1 punto de descargue,53,Norte,477555.9
++1 punto de descargue,53,Sur,359352.9
++1 punto de descargue,54,Centro,343339.8
++1 punto de descargue,54,Norte,429942.7
++1 punto de descargue,54,Sur,314694.5
++1 punto de descargue,55,Centro,411048.3
++1 punto de descargue,55,Norte,469585.5
++1 punto de descargue,55,Sur,313393.0
++1 punto de descargue,56,Centro,364447.6
++1 punto de descargue,56,Norte,499326.0
++1 punto de descargue,56,Sur,334403.5
++1 punto de descargue,57,Centro,335521.2
++1 punto de descargue,57,Norte,437643.0
++1 punto de descargue,57,Sur,277214.6
++1 punto de descargue,58,Centro,409029.3
++1 punto de descargue,58,Norte,415287.3
++1 punto de descargue,58,Sur,347880.8
++1 punto de descargue,59,Centro,371324.7
++1 punto de descargue,59,Norte,388499.8
++1 punto de descargue,59,Sur,273861.3
++1 punto de descargue,60,Centro,400613.0
++1 punto de descargue,60,Norte,429413.0
++1 punto de descargue,60,Sur,308196.1
++1 punto de descargue,61,Centro,428663.3
++1 punto de descargue,61,Norte,468164.4
++1 punto de descargue,61,Sur,362675.0
++1 punto de descargue,62,Centro,400770.1
++1 punto de descargue,62,Norte,503356.1
++1 punto de descargue,62,Sur,335916.7
++1 punto de descargue,63,Centro,351416.3
++1 punto de descargue,63,Norte,381857.3
++1 punto de descargue,63,Sur,291925.0
++1 punto de descargue,64,Centro,395593.6
++1 punto de descargue,64,Norte,459989.6
++1 punto de descargue,64,Sur,292498.6
++1 punto de descargue,65,Centro,392613.5
++1 punto de descargue,65,Norte,510625.4
++1 punto de descargue,65,Sur,314790.9
++1 punto de descargue,66,Centro,430855.6
++1 punto de descargue,66,Norte,492322.1
++1 punto de descargue,66,Sur,313138.5
++1 punto de descargue,67,Centro,394628.7
++1 punto de descargue,67,Norte,498218.0
++1 punto de descargue,67,Sur,382058.4
++1 punto de descargue,68,Centro,429091.0
++1 punto de descargue,68,Norte,471446.0
++1 punto de descargue,68,Sur,307559.0
++1 punto de descargue,69,Centro,428761.4
++1 punto de descargue,69,Norte,485437.5
++1 punto de descargue,69,Sur,310257.5
++1 punto de descargue,70,Centro,441383.3
++1 punto de descargue,70,Norte,484885.0
++1 punto de descargue,70,Sur,363035.4
++1 punto de descargue,71,Centro,391588.7
++1 punto de descargue,71,Norte,474181.6
++1 punto de descargue,71,Sur,280156.1
++1 punto de descargue,72,Centro,369920.2
++1 punto de descargue,72,Norte,418909.2
++1 punto de descargue,72,Sur,302003.4
++1 punto de descargue,73,Centro,375155.4
++1 punto de descargue,73,Norte,483935.0
++1 punto de descargue,73,Sur,346992.3
++1 punto de descargue,74,Centro,394655.4
++1 punto de descargue,74,Norte,525874.3
++1 punto de descargue,74,Sur,358960.4
++1 punto de descargue,75,Centro,376584.3
++1 punto de descargue,75,Norte,403854.4
++1 punto de descargue,75,Sur,362541.2
++1 punto de descargue,76,Centro,464774.1
++1 punto de descargue,76,Norte,496526.6
++1 punto de descargue,76,Sur,343406.0
++1 punto de descargue,77,Centro,429585.5
++1 punto de descargue,77,Norte,504951.5
++1 punto de descargue,77,Sur,366659.9
++1 punto de descargue,78,Centro,441956.3
++1 punto de descargue,78,Norte,391218.7
++1 punto de descargue,78,Sur,332950.2
++1 punto de descargue,79,Centro,366012.6
++1 punto de descargue,79,Norte,388403.1
++1 punto de descargue,79,Sur,319184.5
++1 punto de descargue,80,Centro,408059.3
++1 punto de descargue,80,Norte,461794.7
++1 punto de descargue,80,Sur,243592.2
++1 punto de descargue,81,Centro,455595.8
++1 punto de descargue,81,Norte,468728.5
++1 punto de descargue,81,Sur,370150.8
++1 punto de descargue,82,Centro,415804.8
++1 punto de descargue,82,Norte,482923.2
++1 punto de descargue,82,Sur,283037.2
++1 punto de descargue,83,Centro,409408.3
++1 punto de descargue,83,Norte,413906.6
++1 punto de descargue,83,Sur,268028.1
++1 punto de descargue,84,Centro,386717.5
++1 punto de descargue,84,Norte,434929.1
++1 punto de descargue,84,Sur,335303.1
++1 punto de descargue,85,Centro,422583.4
++1 punto de descargue,85,Norte,435669.3
++1 punto de descargue,85,Sur,306358.7
++1 punto de descargue,86,Centro,383180.1
++1 punto de descargue,86,Norte,421387.7
++1 punto de descargue,86,Sur,334265.8
++1 punto de descargue,87,Centro,304181.8
++1 punto de descargue,87,Norte,433021.0
++1 punto de descargue,87,Sur,250019.1
++1 punto de descargue,88,Centro,420322.6
++1 punto de descargue,88,Norte,454176.6
++1 punto de descargue,88,Sur,359062.9
++1 punto de descargue,89,Centro,387410.2
++1 punto de descargue,89,Norte,430267.8
++1 punto de descargue,89,Sur,376751.2
++1 punto de descargue,90,Centro,390224.4
++1 punto de descargue,90,Norte,436438.7
++1 punto de descargue,90,Sur,260153.2
++1 punto de descargue,91,Centro,400595.3
++1 punto de descargue,91,Norte,463013.1
++1 punto de descargue,91,Sur,360439.2
++1 punto de descargue,92,Centro,329115.1
++1 punto de descargue,92,Norte,415958.4
++1 punto de descargue,92,Sur,282490.6
++1 punto de descargue,93,Centro,428588.4
++1 punto de descargue,93,Norte,514388.1
++1 punto de descargue,93,Sur,358318.6
++1 punto de descargue,94,Centro,341649.0
++1 punto de descargue,94,Norte,423791.3
++1 punto de descargue,94,Sur,370231.0
++1 punto de descargue,95,Centro,399516.9
++1 punto de descargue,95,Norte,487234.4
++1 punto de descargue,95,Sur,343658.3
++1 punto de descargue,96,Centro,374663.7
++1 punto de descargue,96,Norte,485918.3
++1 punto de descargue,96,Sur,261439.9
++1 punto de descargue,97,Centro,385366.3
++1 punto de descargue,97,Norte,460045.7
++1 punto de descargue,97,Sur,298610.8
++1 punto de descargue,98,Centro,412720.5
++1 punto de descargue,98,Norte,479682.2
++1 punto de descargue,98,Sur,330654.6
++1 punto de descargue,99,Centro,415858.6
++1 punto de descargue,99,Norte,436123.6
++1 punto de descargue,99,Sur,308821.9
++1 punto de descargue,100,Centro,375599.6
++1 punto de descargue,100,Norte,500430.8
++1 punto de descargue,100,Sur,352225.9
++1 punto de descargue,101,Centro,330977.3
++1 punto de descargue,101,Norte,445991.1
++1 punto de descargue,101,Sur,313934.9
++1 punto de descargue,102,Centro,450407.0
++1 punto de descargue,102,Norte,458200.7
++1 punto de descargue,102,Sur,346609.8
++1 punto de descargue,103,Centro,406612.6
++1 punto de descargue,103,Norte,512066.0
++1 punto de descargue,103,Sur,343989.5
++1 punto de descargue,104,Centro,381261.5
++1 punto de descargue,104,Norte,518345.4
++1 punto de descargue,104,Sur,356055.9
++1 punto de descargue,105,Centro,425684.5
++1 punto de descargue,105,Norte,501063.8
++1 punto de descargue,105,Sur,357178.5
++1 punto de descargue,106,Centro,427150.3
++1 punto de descargue,106,Norte,476883.1
++1 punto de descargue,106,Sur,339564.9
++1 punto de descargue,107,Centro,422934.5
++1 punto de descargue,107,Norte,462506.2
++1 punto de descargue,107,Sur,357043.0
++1 punto de descargue,108,Centro,352497.5
++1 punto de descargue,108,Norte,528751.7
++1 punto de descargue,108,Sur,355653.4
++1 punto de descargue,109,Centro,375252.4
++1 punto de descargue,109,Norte,421951.1
++1 punto de descargue,109,Sur,290251.8
++1 punto de descargue,110,Centro,432781.5
++1 punto de descargue,110,Norte,522578.8
++1 punto de descargue,110,Sur,344714.4
++1 punto de descargue,111,Centro,356746.5
++1 punto de descargue,111,Norte,486000.1
++1 punto de descargue,111,Sur,294862.5
++1 punto de descargue,112,Centro,418605.6
++1 punto de descargue,112,Norte,432090.3
++1 punto de descargue,112,Sur,324098.6
++1 punto de descargue,113,Centro,393439.1
++1 punto de descargue,113,Norte,431383.1
++1 punto de descargue,113,Sur,333200.0
++1 punto de descargue,114,Centro,402470.0
++1 punto de descargue,114,Norte,485326.0
++1 punto de descargue,114,Sur,318830.9
++1 punto de descargue,115,Centro,401863.3
++1 punto de descargue,115,Norte,522838.1
++1 punto de descargue,115,Sur,363552.0
++1 punto de descargue,116,Centro,379971.7
++1 punto de descargue,116,Norte,459703.0
++1 punto de descargue,116,Sur,313849.3
++1 punto de descargue,117,Centro,462311.2
++1 punto de descargue,117,Norte,446424.6
++1 punto de descargue,117,Sur,357873.8
++1 punto de descargue,118,Centro,420768.8
++1 punto de descargue,118,Norte,499851.4
++1 punto de descargue,118,Sur,370398.8
++1 punto de descargue,119,Centro,405921.1
++1 punto de descargue,119,Norte,484063.5
++1 punto de descargue,119,Sur,368817.2
++1 punto de descargue,120,Centro,336580.3
++1 punto de descargue,120,Norte,458165.0
++1 punto de descargue,120,Sur,353410.6
++1 punto de descargue,121,Centro,354324.8
++1 punto de descargue,121,Norte,509394.4
++1 punto de descargue,121,Sur,345990.5
++1 punto de descargue,122,Centro,394327.6
++1 punto de descargue,122,Norte,526316.4
++1 punto de descargue,122,Sur,347847.9
++1 punto de descargue,123,Centro,424942.8
++1 punto de descargue,123,Norte,467967.5
++1 punto de descargue,123,Sur,312553.7
++1 punto de descargue,124,Centro,327823.8
++1 punto de descargue,124,Norte,466989.9
++1 punto de descargue,124,Sur,281088.3
++1 punto de descargue,125,Centro,349727.1
++1 punto de descargue,125,Norte,450455.9
++1 punto de descargue,125,Sur,340283.9
++1 punto de descargue,126,Centro,402389.3
++1 punto de descargue,126,Norte,472517.3
++1 punto de descargue,126,Sur,333297.1
++1 punto de descargue,127,Centro,415942.9
++1 punto de descargue,127,Norte,505920.7
++1 punto de descargue,127,Sur,315820.6
++1 punto de descargue,128,Centro,300383.5
++1 punto de descargue,128,Norte,454194.7
++1 punto de descargue,128,Sur,299178.2
++1 punto de descargue,129,Centro,337985.3
++1 punto de descargue,129,Norte,388597.7
++1 punto de descargue,129,Sur,327943.2
++1 punto de descargue,130,Centro,411853.4
++1 punto de descargue,130,Norte,459735.6
++1 punto de descargue,130,Sur,356623.2
++1 punto de descargue,131,Centro,354719.1
++1 punto de descargue,131,Norte,458962.6
++1 punto de descargue,131,Sur,314211.2
++1 punto de descargue,132,Centro,432629.8
++1 punto de descargue,132,Norte,477355.9
++1 punto de descargue,132,Sur,334649.5
++1 punto de descargue,133,Centro,406360.0
++1 punto de descargue,133,Norte,452429.2
++1 punto de descargue,133,Sur,290697.7
++1 punto de descargue,134,Centro,415606.7
++1 punto de descargue,134,Norte,486940.6
++1 punto de descargue,134,Sur,325086.5
++1 punto de descargue,135,Centro,348867.6
++1 punto de descargue,135,Norte,478888.6
++1 punto de descargue,135,Sur,251918.3
++1 punto de descargue,136,Centro,373806.5
++1 punto de descargue,136,Norte,516242.8
++1 punto de descargue,136,Sur,366923.0
++1 punto de descargue,137,Centro,411868.5
++1 punto de descargue,137,Norte,407965.5
++1 punto de descargue,137,Sur,368006.4
++1 punto de descargue,138,Centro,388819.0
++1 punto de descargue,138,Norte,421854.2
++1 punto de descargue,138,Sur,304547.1
++1 punto de descargue,139,Centro,450456.3
++1 punto de descargue,139,Norte,464512.1
++1 punto de descargue,139,Sur,308527.2
++1 punto de descargue,140,Centro,419441.6
++1 punto de descargue,140,Norte,425559.8
++1 punto de descargue,140,Sur,358117.7
++1 punto de descargue,141,Centro,318855.0
++1 punto de descargue,141,Norte,497472.3
++1 punto de descargue,141,Sur,342168.3
++1 punto de descargue,142,Centro,390140.9
++1 punto de descargue,142,Norte,484623.9
++1 punto de descargue,142,Sur,284038.0
++1 punto de descargue,143,Centro,409029.9
++1 punto de descargue,143,Norte,503257.9
++1 punto de descargue,143,Sur,306235.5
++1 punto de descargue,144,Centro,376883.1
++1 punto de descargue,144,Norte,456124.5
++1 punto de descargue,144,Sur,356092.1
++1 punto de descargue,145,Centro,418003.7
++1 punto de descargue,145,Norte,481145.9
++1 punto de descargue,145,Sur,361530.6
++1 punto de descargue,146,Centro,408462.2
++1 punto de descargue,146,Norte,460510.0
++1 punto de descargue,146,Sur,323160.2
++1 punto de descargue,147,Centro,389477.3
++1 punto de descargue,147,Norte,495972.8
++1 punto de descargue,147,Sur,373197.1
++1 punto de descargue,148,Centro,381322.2
++1 punto de descargue,148,Norte,449152.6
++1 punto de descargue,148,Sur,316624.2
++1 punto de descargue,149,Centro,385417.0
++1 punto de descargue,149,Norte,455100.6
++1 punto de descargue,149,Sur,287872.1
+Reparaciones más rápidas,0,Centro,445514.2
+Reparaciones más rápidas,0,Norte,511859.6
+Reparaciones más rápidas,0,Sur,364385.4
+Reparaciones más rápidas,1,Centro,460529.4
+Reparaciones más rápidas,1,Norte,468075.8
+Reparaciones más rápidas,1,Sur,366892.3
+Reparaciones más rápidas,2,Centro,462328.9
+Reparaciones más rápidas,2,Norte,537233.8
+Reparaciones más rápidas,2,Sur,369027.6
+Reparaciones más rápidas,3,Centro,418794.5
+Reparaciones más rápidas,3,Norte,502996.4
+Reparaciones más rápidas,3,Sur,376459.2
+Reparaciones más rápidas,4,Centro,424264.7
+Reparaciones más rápidas,4,Norte,465760.7
+Reparaciones más rápidas,4,Sur,323046.4
+Reparaciones más rápidas,5,Centro,380210.3
+Reparaciones más rápidas,5,Norte,484620.8
+Reparaciones más rápidas,5,Sur,365945.2
+Reparaciones más rápidas,6,Centro,459314.2
+Reparaciones más rápidas,6,Norte,517711.4
+Reparaciones más rápidas,6,Sur,346403.5
+Reparaciones más rápidas,7,Centro,395629.4
+Reparaciones más rápidas,7,Norte,486994.7
+Reparaciones más rápidas,7,Sur,363308.9
+Reparaciones más rápidas,8,Centro,453498.7
+Reparaciones más rápidas,8,Norte,511366.1
+Reparaciones más rápidas,8,Sur,328125.7
+Reparaciones más rápidas,9,Centro,382212.0
+Reparaciones más rápidas,9,Norte,495360.8
+Reparaciones más rápidas,9,Sur,358756.3
+Reparaciones más rápidas,10,Centro,466170.7
+Reparaciones más rápidas,10,Norte,535677.0
+Reparaciones más rápidas,10,Sur,331422.3
+Reparaciones más rápidas,11,Centro,439164.8
+Reparaciones más rápidas,11,Norte,496805.7
+Reparaciones más rápidas,11,Sur,371044.2
+Reparaciones más rápidas,12,Centro,427366.3
+Reparaciones más rápidas,12,Norte,459261.8
+Reparaciones más rápidas,12,Sur,373435.8
+Reparaciones más rápidas,13,Centro,441281.9
+Reparaciones más rápidas,13,Norte,500308.4
+Reparaciones más rápidas,13,Sur,344701.9
+Reparaciones más rápidas,14,Centro,441212.2
+Reparaciones más rápidas,14,Norte,479836.4
+Reparaciones más rápidas,14,Sur,358127.3
+Reparaciones más rápidas,15,Centro,460743.0
+Reparaciones más rápidas,15,Norte,528830.0
+Reparaciones más rápidas,15,Sur,315751.2
+Reparaciones más rápidas,16,Centro,368174.3
+Reparaciones más rápidas,16,Norte,426140.8
+Reparaciones más rápidas,16,Sur,314003.2
+Reparaciones más rápidas,17,Centro,455002.9
+Reparaciones más rápidas,17,Norte,490745.1
+Reparaciones más rápidas,17,Sur,377421.4
+Reparaciones más rápidas,18,Centro,429274.6
+Reparaciones más rápidas,18,Norte,512897.7
+Reparaciones más rápidas,18,Sur,337910.2
+Reparaciones más rápidas,19,Centro,433792.7
+Reparaciones más rápidas,19,Norte,487287.4
+Reparaciones más rápidas,19,Sur,285159.6
+Reparaciones más rápidas,20,Centro,430240.9
+Reparaciones más rápidas,20,Norte,459170.3
+Reparaciones más rápidas,20,Sur,339175.7
+Reparaciones más rápidas,21,Centro,449140.6
+Reparaciones más rápidas,21,Norte,501810.8
+Reparaciones más rápidas,21,Sur,343566.8
+Reparaciones más rápidas,22,Centro,423971.0
+Reparaciones más rápidas,22,Norte,533109.6
+Reparaciones más rápidas,22,Sur,371453.5
+Reparaciones más rápidas,23,Centro,417287.5
+Reparaciones más rápidas,23,Norte,491139.4
+Reparaciones más rápidas,23,Sur,328932.7
+Reparaciones más rápidas,24,Centro,435568.2
+Reparaciones más rápidas,24,Norte,513401.0
+Reparaciones más rápidas,24,Sur,344103.9
+Reparaciones más rápidas,25,Centro,461195.1
+Reparaciones más rápidas,25,Norte,474682.1
+Reparaciones más rápidas,25,Sur,394777.1
+Reparaciones más rápidas,26,Centro,466394.2
+Reparaciones más rápidas,26,Norte,512488.6
+Reparaciones más rápidas,26,Sur,357117.9
+Reparaciones más rápidas,27,Centro,434367.2
+Reparaciones más rápidas,27,Norte,456342.7
+Reparaciones más rápidas,27,Sur,381803.8
+Reparaciones más rápidas,28,Centro,395640.3
+Reparaciones más rápidas,28,Norte,495783.6
+Reparaciones más rápidas,28,Sur,369780.6
+Reparaciones más rápidas,29,Centro,438093.8
+Reparaciones más rápidas,29,Norte,498301.5
+Reparaciones más rápidas,29,Sur,360387.7
+Reparaciones más rápidas,30,Centro,448005.4
+Reparaciones más rápidas,30,Norte,487425.3
+Reparaciones más rápidas,30,Sur,302715.1
+Reparaciones más rápidas,31,Centro,448284.4
+Reparaciones más rápidas,31,Norte,527481.6
+Reparaciones más rápidas,31,Sur,355193.5
+Reparaciones más rápidas,32,Centro,438302.9
+Reparaciones más rápidas,32,Norte,519257.2
+Reparaciones más rápidas,32,Sur,385702.4
+Reparaciones más rápidas,33,Centro,436083.4
+Reparaciones más rápidas,33,Norte,526476.1
+Reparaciones más rápidas,33,Sur,343650.1
+Reparaciones más rápidas,34,Centro,434990.1
+Reparaciones más rápidas,34,Norte,478346.9
+Reparaciones más rápidas,34,Sur,351224.1
+Reparaciones más rápidas,35,Centro,439933.6
+Reparaciones más rápidas,35,Norte,503467.6
+Reparaciones más rápidas,35,Sur,336940.7
+Reparaciones más rápidas,36,Centro,466825.0
+Reparaciones más rápidas,36,Norte,533180.7
+Reparaciones más rápidas,36,Sur,395626.9
+Reparaciones más rápidas,37,Centro,430787.5
+Reparaciones más rápidas,37,Norte,516795.3
+Reparaciones más rápidas,37,Sur,338507.7
+Reparaciones más rápidas,38,Centro,433071.3
+Reparaciones más rápidas,38,Norte,495459.4
+Reparaciones más rápidas,38,Sur,383500.6
+Reparaciones más rápidas,39,Centro,436776.2
+Reparaciones más rápidas,39,Norte,504413.2
+Reparaciones más rápidas,39,Sur,354241.1
+Reparaciones más rápidas,40,Centro,464296.6
+Reparaciones más rápidas,40,Norte,445764.8
+Reparaciones más rápidas,40,Sur,337953.1
+Reparaciones más rápidas,41,Centro,425763.1
+Reparaciones más rápidas,41,Norte,493895.7
+Reparaciones más rápidas,41,Sur,362906.1
+Reparaciones más rápidas,42,Centro,413186.4
+Reparaciones más rápidas,42,Norte,515623.9
+Reparaciones más rápidas,42,Sur,371388.2
+Reparaciones más rápidas,43,Centro,412525.7
+Reparaciones más rápidas,43,Norte,512261.7
+Reparaciones más rápidas,43,Sur,375760.1
+Reparaciones más rápidas,44,Centro,421902.6
+Reparaciones más rápidas,44,Norte,505295.7
+Reparaciones más rápidas,44,Sur,344320.0
+Reparaciones más rápidas,45,Centro,416744.1
+Reparaciones más rápidas,45,Norte,505323.3
+Reparaciones más rápidas,45,Sur,339911.2
+Reparaciones más rápidas,46,Centro,374425.3
+Reparaciones más rápidas,46,Norte,479073.1
+Reparaciones más rápidas,46,Sur,348885.5
+Reparaciones más rápidas,47,Centro,435247.1
+Reparaciones más rápidas,47,Norte,521510.6
+Reparaciones más rápidas,47,Sur,370081.7
+Reparaciones más rápidas,48,Centro,358536.5
+Reparaciones más rápidas,48,Norte,479479.3
+Reparaciones más rápidas,48,Sur,336930.4
+Reparaciones más rápidas,49,Centro,428774.7
+Reparaciones más rápidas,49,Norte,489406.6
+Reparaciones más rápidas,49,Sur,356277.0
+Reparaciones más rápidas,50,Centro,468405.7
+Reparaciones más rápidas,50,Norte,494186.2
+Reparaciones más rápidas,50,Sur,384071.1
+Reparaciones más rápidas,51,Centro,378445.9
+Reparaciones más rápidas,51,Norte,486411.8
+Reparaciones más rápidas,51,Sur,338448.2
+Reparaciones más rápidas,52,Centro,438523.5
+Reparaciones más rápidas,52,Norte,518428.2
+Reparaciones más rápidas,52,Sur,374502.1
+Reparaciones más rápidas,53,Centro,431757.9
+Reparaciones más rápidas,53,Norte,491301.6
+Reparaciones más rápidas,53,Sur,366092.0
+Reparaciones más rápidas,54,Centro,431368.6
+Reparaciones más rápidas,54,Norte,539581.4
+Reparaciones más rápidas,54,Sur,356845.4
+Reparaciones más rápidas,55,Centro,451806.7
+Reparaciones más rápidas,55,Norte,496857.6
+Reparaciones más rápidas,55,Sur,367996.3
+Reparaciones más rápidas,56,Centro,435588.5
+Reparaciones más rápidas,56,Norte,524572.7
+Reparaciones más rápidas,56,Sur,379500.7
+Reparaciones más rápidas,57,Centro,415711.2
+Reparaciones más rápidas,57,Norte,530927.8
+Reparaciones más rápidas,57,Sur,338637.4
+Reparaciones más rápidas,58,Centro,404210.4
+Reparaciones más rápidas,58,Norte,518132.0
+Reparaciones más rápidas,58,Sur,350581.3
+Reparaciones más rápidas,59,Centro,472190.9
+Reparaciones más rápidas,59,Norte,528970.0
+Reparaciones más rápidas,59,Sur,388632.8
+Reparaciones más rápidas,60,Centro,420730.8
+Reparaciones más rápidas,60,Norte,470968.3
+Reparaciones más rápidas,60,Sur,358480.9
+Reparaciones más rápidas,61,Centro,448012.8
+Reparaciones más rápidas,61,Norte,523284.2
+Reparaciones más rápidas,61,Sur,371529.4
+Reparaciones más rápidas,62,Centro,437470.8
+Reparaciones más rápidas,62,Norte,490077.5
+Reparaciones más rápidas,62,Sur,372128.8
+Reparaciones más rápidas,63,Centro,427519.2
+Reparaciones más rápidas,63,Norte,531289.3
+Reparaciones más rápidas,63,Sur,382326.6
+Reparaciones más rápidas,64,Centro,457678.7
+Reparaciones más rápidas,64,Norte,490522.8
+Reparaciones más rápidas,64,Sur,363136.4
+Reparaciones más rápidas,65,Centro,395038.8
+Reparaciones más rápidas,65,Norte,496487.0
+Reparaciones más rápidas,65,Sur,352374.4
+Reparaciones más rápidas,66,Centro,434213.0
+Reparaciones más rápidas,66,Norte,478846.0
+Reparaciones más rápidas,66,Sur,344802.6
+Reparaciones más rápidas,67,Centro,456909.5
+Reparaciones más rápidas,67,Norte,528739.7
+Reparaciones más rápidas,67,Sur,391297.7
+Reparaciones más rápidas,68,Centro,449603.3
+Reparaciones más rápidas,68,Norte,512239.8
+Reparaciones más rápidas,68,Sur,354678.1
+Reparaciones más rápidas,69,Centro,399268.8
+Reparaciones más rápidas,69,Norte,519018.8
+Reparaciones más rápidas,69,Sur,372885.5
+Reparaciones más rápidas,70,Centro,408960.6
+Reparaciones más rápidas,70,Norte,519658.9
+Reparaciones más rápidas,70,Sur,343764.0
+Reparaciones más rápidas,71,Centro,433825.8
+Reparaciones más rápidas,71,Norte,493956.8
+Reparaciones más rápidas,71,Sur,358924.8
+Reparaciones más rápidas,72,Centro,429663.1
+Reparaciones más rápidas,72,Norte,509808.4
+Reparaciones más rápidas,72,Sur,366331.6
+Reparaciones más rápidas,73,Centro,434358.9
+Reparaciones más rápidas,73,Norte,474980.6
+Reparaciones más rápidas,73,Sur,354717.7
+Reparaciones más rápidas,74,Centro,421542.3
+Reparaciones más rápidas,74,Norte,531407.8
+Reparaciones más rápidas,74,Sur,383031.3
+Reparaciones más rápidas,75,Centro,411971.6
+Reparaciones más rápidas,75,Norte,515180.8
+Reparaciones más rápidas,75,Sur,297580.2
+Reparaciones más rápidas,76,Centro,451543.4
+Reparaciones más rápidas,76,Norte,494236.9
+Reparaciones más rápidas,76,Sur,336025.7
+Reparaciones más rápidas,77,Centro,397833.3
+Reparaciones más rápidas,77,Norte,523101.7
+Reparaciones más rápidas,77,Sur,357246.5
+Reparaciones más rápidas,78,Centro,413625.3
+Reparaciones más rápidas,78,Norte,492935.9
+Reparaciones más rápidas,78,Sur,350576.3
+Reparaciones más rápidas,79,Centro,418207.8
+Reparaciones más rápidas,79,Norte,500801.2
+Reparaciones más rápidas,79,Sur,347972.1
+Reparaciones más rápidas,80,Centro,439715.7
+Reparaciones más rápidas,80,Norte,501585.7
+Reparaciones más rápidas,80,Sur,348199.6
+Reparaciones más rápidas,81,Centro,450176.0
+Reparaciones más rápidas,81,Norte,501585.7
+Reparaciones más rápidas,81,Sur,344632.0
+Reparaciones más rápidas,82,Centro,399518.1
+Reparaciones más rápidas,82,Norte,475423.1
+Reparaciones más rápidas,82,Sur,345079.9
+Reparaciones más rápidas,83,Centro,429652.2
+Reparaciones más rápidas,83,Norte,487679.7
+Reparaciones más rápidas,83,Sur,346879.4
+Reparaciones más rápidas,84,Centro,464953.4
+Reparaciones más rápidas,84,Norte,506337.3
+Reparaciones más rápidas,84,Sur,344112.1
+Reparaciones más rápidas,85,Centro,402289.2
+Reparaciones más rápidas,85,Norte,463367.0
+Reparaciones más rápidas,85,Sur,321731.5
+Reparaciones más rápidas,86,Centro,430966.2
+Reparaciones más rápidas,86,Norte,518664.9
+Reparaciones más rápidas,86,Sur,363075.5
+Reparaciones más rápidas,87,Centro,444128.1
+Reparaciones más rápidas,87,Norte,499038.0
+Reparaciones más rápidas,87,Sur,344716.9
+Reparaciones más rápidas,88,Centro,448296.2
+Reparaciones más rápidas,88,Norte,477012.4
+Reparaciones más rápidas,88,Sur,365219.1
+Reparaciones más rápidas,89,Centro,454096.0
+Reparaciones más rápidas,89,Norte,490045.6
+Reparaciones más rápidas,89,Sur,372632.1
+Reparaciones más rápidas,90,Centro,363584.3
+Reparaciones más rápidas,90,Norte,506185.3
+Reparaciones más rápidas,90,Sur,359333.1
+Reparaciones más rápidas,91,Centro,431925.5
+Reparaciones más rápidas,91,Norte,512427.3
+Reparaciones más rápidas,91,Sur,369960.6
+Reparaciones más rápidas,92,Centro,468831.5
+Reparaciones más rápidas,92,Norte,510846.7
+Reparaciones más rápidas,92,Sur,357961.0
+Reparaciones más rápidas,93,Centro,443998.3
+Reparaciones más rápidas,93,Norte,511579.1
+Reparaciones más rápidas,93,Sur,377363.4
+Reparaciones más rápidas,94,Centro,413434.3
+Reparaciones más rápidas,94,Norte,485086.3
+Reparaciones más rápidas,94,Sur,329281.1
+Reparaciones más rápidas,95,Centro,438109.7
+Reparaciones más rápidas,95,Norte,515951.9
+Reparaciones más rápidas,95,Sur,371735.7
+Reparaciones más rápidas,96,Centro,452764.3
+Reparaciones más rápidas,96,Norte,474788.3
+Reparaciones más rápidas,96,Sur,325358.1
+Reparaciones más rápidas,97,Centro,425346.6
+Reparaciones más rápidas,97,Norte,487110.6
+Reparaciones más rápidas,97,Sur,361323.5
+Reparaciones más rápidas,98,Centro,452189.2
+Reparaciones más rápidas,98,Norte,501733.4
+Reparaciones más rápidas,98,Sur,372391.5
+Reparaciones más rápidas,99,Centro,415428.3
+Reparaciones más rápidas,99,Norte,437755.1
+Reparaciones más rápidas,99,Sur,348565.7
+Reparaciones más rápidas,100,Centro,417030.2
+Reparaciones más rápidas,100,Norte,523753.9
+Reparaciones más rápidas,100,Sur,352641.1
+Reparaciones más rápidas,101,Centro,452524.0
+Reparaciones más rápidas,101,Norte,492395.9
+Reparaciones más rápidas,101,Sur,370642.1
+Reparaciones más rápidas,102,Centro,455982.5
+Reparaciones más rápidas,102,Norte,509596.7
+Reparaciones más rápidas,102,Sur,351575.3
+Reparaciones más rápidas,103,Centro,439204.5
+Reparaciones más rápidas,103,Norte,539224.2
+Reparaciones más rápidas,103,Sur,390044.8
+Reparaciones más rápidas,104,Centro,459161.0
+Reparaciones más rápidas,104,Norte,532024.7
+Reparaciones más rápidas,104,Sur,379022.4
+Reparaciones más rápidas,105,Centro,455400.5
+Reparaciones más rápidas,105,Norte,518066.4
+Reparaciones más rápidas,105,Sur,353438.9
+Reparaciones más rápidas,106,Centro,438056.6
+Reparaciones más rápidas,106,Norte,514916.2
+Reparaciones más rápidas,106,Sur,346352.0
+Reparaciones más rápidas,107,Centro,451071.3
+Reparaciones más rápidas,107,Norte,481548.6
+Reparaciones más rápidas,107,Sur,384461.4
+Reparaciones más rápidas,108,Centro,460083.3
+Reparaciones más rápidas,108,Norte,487311.0
+Reparaciones más rápidas,108,Sur,378959.2
+Reparaciones más rápidas,109,Centro,480512.4
+Reparaciones más rápidas,109,Norte,507834.7
+Reparaciones más rápidas,109,Sur,365493.4
+Reparaciones más rápidas,110,Centro,419140.6
+Reparaciones más rápidas,110,Norte,530462.5
+Reparaciones más rápidas,110,Sur,373200.8
+Reparaciones más rápidas,111,Centro,432272.2
+Reparaciones más rápidas,111,Norte,513833.0
+Reparaciones más rápidas,111,Sur,365349.8
+Reparaciones más rápidas,112,Centro,446792.2
+Reparaciones más rápidas,112,Norte,507561.7
+Reparaciones más rápidas,112,Sur,336527.2
+Reparaciones más rápidas,113,Centro,443818.9
+Reparaciones más rápidas,113,Norte,537563.9
+Reparaciones más rápidas,113,Sur,315984.6
+Reparaciones más rápidas,114,Centro,456154.7
+Reparaciones más rápidas,114,Norte,512594.4
+Reparaciones más rápidas,114,Sur,375198.2
+Reparaciones más rápidas,115,Centro,448902.1
+Reparaciones más rápidas,115,Norte,516132.5
+Reparaciones más rápidas,115,Sur,353258.1
+Reparaciones más rápidas,116,Centro,400142.5
+Reparaciones más rápidas,116,Norte,503608.3
+Reparaciones más rápidas,116,Sur,328588.9
+Reparaciones más rápidas,117,Centro,433113.3
+Reparaciones más rápidas,117,Norte,457898.7
+Reparaciones más rápidas,117,Sur,354733.2
+Reparaciones más rápidas,118,Centro,416445.0
+Reparaciones más rápidas,118,Norte,501596.1
+Reparaciones más rápidas,118,Sur,373771.8
+Reparaciones más rápidas,119,Centro,431172.9
+Reparaciones más rápidas,119,Norte,507425.7
+Reparaciones más rápidas,119,Sur,394865.4
+Reparaciones más rápidas,120,Centro,450004.2
+Reparaciones más rápidas,120,Norte,510469.0
+Reparaciones más rápidas,120,Sur,375019.9
+Reparaciones más rápidas,121,Centro,442121.5
+Reparaciones más rápidas,121,Norte,507832.3
+Reparaciones más rápidas,121,Sur,366691.1
+Reparaciones más rápidas,122,Centro,386330.4
+Reparaciones más rápidas,122,Norte,529872.7
+Reparaciones más rápidas,122,Sur,349839.4
+Reparaciones más rápidas,123,Centro,348776.0
+Reparaciones más rápidas,123,Norte,478367.4
+Reparaciones más rápidas,123,Sur,336714.5
+Reparaciones más rápidas,124,Centro,412873.2
+Reparaciones más rápidas,124,Norte,517997.7
+Reparaciones más rápidas,124,Sur,351659.6
+Reparaciones más rápidas,125,Centro,386783.0
+Reparaciones más rápidas,125,Norte,510954.9
+Reparaciones más rápidas,125,Sur,367520.3
+Reparaciones más rápidas,126,Centro,421548.0
+Reparaciones más rápidas,126,Norte,504476.0
+Reparaciones más rápidas,126,Sur,330647.5
+Reparaciones más rápidas,127,Centro,454049.2
+Reparaciones más rápidas,127,Norte,495374.4
+Reparaciones más rápidas,127,Sur,355997.7
+Reparaciones más rápidas,128,Centro,401490.2
+Reparaciones más rápidas,128,Norte,511065.5
+Reparaciones más rápidas,128,Sur,325704.2
+Reparaciones más rápidas,129,Centro,411495.9
+Reparaciones más rápidas,129,Norte,472529.7
+Reparaciones más rápidas,129,Sur,332828.2
+Reparaciones más rápidas,130,Centro,458746.3
+Reparaciones más rápidas,130,Norte,507680.8
+Reparaciones más rápidas,130,Sur,378311.6
+Reparaciones más rápidas,131,Centro,446275.6
+Reparaciones más rápidas,131,Norte,438758.6
+Reparaciones más rápidas,131,Sur,367244.7
+Reparaciones más rápidas,132,Centro,424371.4
+Reparaciones más rápidas,132,Norte,525222.8
+Reparaciones más rápidas,132,Sur,365465.7
+Reparaciones más rápidas,133,Centro,425891.1
+Reparaciones más rápidas,133,Norte,428518.0
+Reparaciones más rápidas,133,Sur,329626.9
+Reparaciones más rápidas,134,Centro,424422.7
+Reparaciones más rápidas,134,Norte,493835.9
+Reparaciones más rápidas,134,Sur,383147.6
+Reparaciones más rápidas,135,Centro,448506.7
+Reparaciones más rápidas,135,Norte,541938.7
+Reparaciones más rápidas,135,Sur,369469.5
+Reparaciones más rápidas,136,Centro,430574.7
+Reparaciones más rápidas,136,Norte,500341.8
+Reparaciones más rápidas,136,Sur,368306.6
+Reparaciones más rápidas,137,Centro,472775.6
+Reparaciones más rápidas,137,Norte,504891.8
+Reparaciones más rápidas,137,Sur,395031.5
+Reparaciones más rápidas,138,Centro,429738.8
+Reparaciones más rápidas,138,Norte,508451.7
+Reparaciones más rápidas,138,Sur,363614.1
+Reparaciones más rápidas,139,Centro,448364.8
+Reparaciones más rápidas,139,Norte,518496.8
+Reparaciones más rápidas,139,Sur,364706.2
+Reparaciones más rápidas,140,Centro,438424.5
+Reparaciones más rápidas,140,Norte,526450.9
+Reparaciones más rápidas,140,Sur,339847.6
+Reparaciones más rápidas,141,Centro,446616.0
+Reparaciones más rápidas,141,Norte,480495.5
+Reparaciones más rápidas,141,Sur,363961.1
+Reparaciones más rápidas,142,Centro,453139.2
+Reparaciones más rápidas,142,Norte,490630.1
+Reparaciones más rápidas,142,Sur,358313.0
+Reparaciones más rápidas,143,Centro,456538.4
+Reparaciones más rápidas,143,Norte,515068.9
+Reparaciones más rápidas,143,Sur,371452.6
+Reparaciones más rápidas,144,Centro,450391.6
+Reparaciones más rápidas,144,Norte,500918.7
+Reparaciones más rápidas,144,Sur,376336.6
+Reparaciones más rápidas,145,Centro,429720.2
+Reparaciones más rápidas,145,Norte,529613.7
+Reparaciones más rápidas,145,Sur,378885.7
+Reparaciones más rápidas,146,Centro,463168.2
+Reparaciones más rápidas,146,Norte,502684.8
+Reparaciones más rápidas,146,Sur,349418.2
+Reparaciones más rápidas,147,Centro,439966.1
+Reparaciones más rápidas,147,Norte,479857.4
+Reparaciones más rápidas,147,Sur,372893.6
+Reparaciones más rápidas,148,Centro,448678.4
+Reparaciones más rápidas,148,Norte,518622.2
+Reparaciones más rápidas,148,Sur,383103.1
+Reparaciones más rápidas,149,Centro,424132.6
+Reparaciones más rápidas,149,Norte,534150.7
+Reparaciones más rápidas,149,Sur,360498.1
+Reparto 6-8-10,0,Centro,426905.2
+Reparto 6-8-10,0,Norte,368384.9
+Reparto 6-8-10,0,Sur,420041.9
+Reparto 6-8-10,1,Centro,397760.0
+Reparto 6-8-10,1,Norte,375530.9
+Reparto 6-8-10,1,Sur,419117.9
+Reparto 6-8-10,2,Centro,452124.7
+Reparto 6-8-10,2,Norte,407634.9
+Reparto 6-8-10,2,Sur,417907.9
+Reparto 6-8-10,3,Centro,358859.2
+Reparto 6-8-10,3,Norte,380973.4
+Reparto 6-8-10,3,Sur,407370.6
+Reparto 6-8-10,4,Centro,320735.4
+Reparto 6-8-10,4,Norte,374513.0
+Reparto 6-8-10,4,Sur,372023.2
+Reparto 6-8-10,5,Centro,425589.9
+Reparto 6-8-10,5,Norte,419400.5
+Reparto 6-8-10,5,Sur,443535.9
+Reparto 6-8-10,6,Centro,400310.1
+Reparto 6-8-10,6,Norte,442775.9
+Reparto 6-8-10,6,Sur,417740.1
+Reparto 6-8-10,7,Centro,452977.5
+Reparto 6-8-10,7,Norte,377431.4
+Reparto 6-8-10,7,Sur,385454.0
+Reparto 6-8-10,8,Centro,442889.7
+Reparto 6-8-10,8,Norte,405787.0
+Reparto 6-8-10,8,Sur,379372.1
+Reparto 6-8-10,9,Centro,369168.9
+Reparto 6-8-10,9,Norte,366674.7
+Reparto 6-8-10,9,Sur,397986.3
+Reparto 6-8-10,10,Centro,442557.3
+Reparto 6-8-10,10,Norte,408022.7
+Reparto 6-8-10,10,Sur,382976.6
+Reparto 6-8-10,11,Centro,409575.5
+Reparto 6-8-10,11,Norte,405070.8
+Reparto 6-8-10,11,Sur,411894.2
+Reparto 6-8-10,12,Centro,399039.9
+Reparto 6-8-10,12,Norte,332064.4
+Reparto 6-8-10,12,Sur,367363.6
+Reparto 6-8-10,13,Centro,379270.5
+Reparto 6-8-10,13,Norte,374101.1
+Reparto 6-8-10,13,Sur,379077.1
+Reparto 6-8-10,14,Centro,388048.9
+Reparto 6-8-10,14,Norte,290285.5
+Reparto 6-8-10,14,Sur,384230.0
+Reparto 6-8-10,15,Centro,342655.9
+Reparto 6-8-10,15,Norte,438868.0
+Reparto 6-8-10,15,Sur,462803.3
+Reparto 6-8-10,16,Centro,381998.9
+Reparto 6-8-10,16,Norte,438442.5
+Reparto 6-8-10,16,Sur,412658.6
+Reparto 6-8-10,17,Centro,449399.8
+Reparto 6-8-10,17,Norte,428195.8
+Reparto 6-8-10,17,Sur,451941.0
+Reparto 6-8-10,18,Centro,437341.0
+Reparto 6-8-10,18,Norte,400439.3
+Reparto 6-8-10,18,Sur,457484.8
+Reparto 6-8-10,19,Centro,419576.2
+Reparto 6-8-10,19,Norte,392867.3
+Reparto 6-8-10,19,Sur,433604.3
+Reparto 6-8-10,20,Centro,351553.6
+Reparto 6-8-10,20,Norte,394990.5
+Reparto 6-8-10,20,Sur,340464.7
+Reparto 6-8-10,21,Centro,369204.3
+Reparto 6-8-10,21,Norte,322992.4
+Reparto 6-8-10,21,Sur,344415.0
+Reparto 6-8-10,22,Centro,347356.0
+Reparto 6-8-10,22,Norte,455374.4
+Reparto 6-8-10,22,Sur,453576.3
+Reparto 6-8-10,23,Centro,381552.3
+Reparto 6-8-10,23,Norte,344529.4
+Reparto 6-8-10,23,Sur,401973.6
+Reparto 6-8-10,24,Centro,349867.8
+Reparto 6-8-10,24,Norte,400530.2
+Reparto 6-8-10,24,Sur,433465.3
+Reparto 6-8-10,25,Centro,407155.6
+Reparto 6-8-10,25,Norte,353256.4
+Reparto 6-8-10,25,Sur,363638.4
+Reparto 6-8-10,26,Centro,385399.8
+Reparto 6-8-10,26,Norte,366768.5
+Reparto 6-8-10,26,Sur,404320.4
+Reparto 6-8-10,27,Centro,399626.7
+Reparto 6-8-10,27,Norte,375497.2
+Reparto 6-8-10,27,Sur,447387.3
+Reparto 6-8-10,28,Centro,448461.3
+Reparto 6-8-10,28,Norte,375606.0
+Reparto 6-8-10,28,Sur,431585.9
+Reparto 6-8-10,29,Centro,363616.8
+Reparto 6-8-10,29,Norte,359634.2
+Reparto 6-8-10,29,Sur,406754.4
+Reparto 6-8-10,30,Centro,431115.1
+Reparto 6-8-10,30,Norte,397785.5
+Reparto 6-8-10,30,Sur,369807.3
+Reparto 6-8-10,31,Centro,400228.8
+Reparto 6-8-10,31,Norte,342372.0
+Reparto 6-8-10,31,Sur,378289.9
+Reparto 6-8-10,32,Centro,390822.2
+Reparto 6-8-10,32,Norte,357358.2
+Reparto 6-8-10,32,Sur,381405.4
+Reparto 6-8-10,33,Centro,453844.9
+Reparto 6-8-10,33,Norte,423130.5
+Reparto 6-8-10,33,Sur,394405.3
+Reparto 6-8-10,34,Centro,405238.2
+Reparto 6-8-10,34,Norte,365416.6
+Reparto 6-8-10,34,Sur,427749.0
+Reparto 6-8-10,35,Centro,395488.7
+Reparto 6-8-10,35,Norte,421998.4
+Reparto 6-8-10,35,Sur,422520.7
+Reparto 6-8-10,36,Centro,448080.4
+Reparto 6-8-10,36,Norte,362897.4
+Reparto 6-8-10,36,Sur,431302.9
+Reparto 6-8-10,37,Centro,391000.0
+Reparto 6-8-10,37,Norte,362473.8
+Reparto 6-8-10,37,Sur,366799.1
+Reparto 6-8-10,38,Centro,370720.3
+Reparto 6-8-10,38,Norte,365194.6
+Reparto 6-8-10,38,Sur,400384.8
+Reparto 6-8-10,39,Centro,363900.2
+Reparto 6-8-10,39,Norte,274039.9
+Reparto 6-8-10,39,Sur,322074.6
+Reparto 6-8-10,40,Centro,354680.8
+Reparto 6-8-10,40,Norte,325044.9
+Reparto 6-8-10,40,Sur,339111.0
+Reparto 6-8-10,41,Centro,378127.7
+Reparto 6-8-10,41,Norte,364201.1
+Reparto 6-8-10,41,Sur,399703.9
+Reparto 6-8-10,42,Centro,441038.3
+Reparto 6-8-10,42,Norte,389821.4
+Reparto 6-8-10,42,Sur,393293.0
+Reparto 6-8-10,43,Centro,445285.1
+Reparto 6-8-10,43,Norte,390726.2
+Reparto 6-8-10,43,Sur,418377.5
+Reparto 6-8-10,44,Centro,444959.5
+Reparto 6-8-10,44,Norte,383617.1
+Reparto 6-8-10,44,Sur,436273.8
+Reparto 6-8-10,45,Centro,410905.5
+Reparto 6-8-10,45,Norte,384483.8
+Reparto 6-8-10,45,Sur,361152.1
+Reparto 6-8-10,46,Centro,437695.8
+Reparto 6-8-10,46,Norte,356768.0
+Reparto 6-8-10,46,Sur,326237.5
+Reparto 6-8-10,47,Centro,400429.1
+Reparto 6-8-10,47,Norte,359913.8
+Reparto 6-8-10,47,Sur,410893.9
+Reparto 6-8-10,48,Centro,337020.2
+Reparto 6-8-10,48,Norte,349256.5
+Reparto 6-8-10,48,Sur,385805.8
+Reparto 6-8-10,49,Centro,428125.2
+Reparto 6-8-10,49,Norte,444825.4
+Reparto 6-8-10,49,Sur,401970.2
+Reparto 6-8-10,50,Centro,407832.5
+Reparto 6-8-10,50,Norte,398481.6
+Reparto 6-8-10,50,Sur,395244.0
+Reparto 6-8-10,51,Centro,437678.4
+Reparto 6-8-10,51,Norte,425897.9
+Reparto 6-8-10,51,Sur,430158.7
+Reparto 6-8-10,52,Centro,326664.9
+Reparto 6-8-10,52,Norte,417054.1
+Reparto 6-8-10,52,Sur,347439.3
+Reparto 6-8-10,53,Centro,370412.9
+Reparto 6-8-10,53,Norte,390663.5
+Reparto 6-8-10,53,Sur,414876.7
+Reparto 6-8-10,54,Centro,346779.6
+Reparto 6-8-10,54,Norte,389199.9
+Reparto 6-8-10,54,Sur,375584.3
+Reparto 6-8-10,55,Centro,425327.9
+Reparto 6-8-10,55,Norte,374025.9
+Reparto 6-8-10,55,Sur,387656.1
+Reparto 6-8-10,56,Centro,405279.7
+Reparto 6-8-10,56,Norte,422336.9
+Reparto 6-8-10,56,Sur,359797.6
+Reparto 6-8-10,57,Centro,364897.2
+Reparto 6-8-10,57,Norte,266940.5
+Reparto 6-8-10,57,Sur,369221.3
+Reparto 6-8-10,58,Centro,433729.3
+Reparto 6-8-10,58,Norte,400235.7
+Reparto 6-8-10,58,Sur,411888.6
+Reparto 6-8-10,59,Centro,463787.2
+Reparto 6-8-10,59,Norte,337138.2
+Reparto 6-8-10,59,Sur,456812.2
+Reparto 6-8-10,60,Centro,377387.2
+Reparto 6-8-10,60,Norte,415071.6
+Reparto 6-8-10,60,Sur,406777.4
+Reparto 6-8-10,61,Centro,457715.9
+Reparto 6-8-10,61,Norte,359032.5
+Reparto 6-8-10,61,Sur,392065.3
+Reparto 6-8-10,62,Centro,406904.8
+Reparto 6-8-10,62,Norte,383443.5
+Reparto 6-8-10,62,Sur,437301.8
+Reparto 6-8-10,63,Centro,441337.6
+Reparto 6-8-10,63,Norte,398040.4
+Reparto 6-8-10,63,Sur,430224.9
+Reparto 6-8-10,64,Centro,405330.4
+Reparto 6-8-10,64,Norte,441857.8
+Reparto 6-8-10,64,Sur,412212.9
+Reparto 6-8-10,65,Centro,333433.4
+Reparto 6-8-10,65,Norte,375146.4
+Reparto 6-8-10,65,Sur,397344.4
+Reparto 6-8-10,66,Centro,435971.2
+Reparto 6-8-10,66,Norte,368958.3
+Reparto 6-8-10,66,Sur,376125.0
+Reparto 6-8-10,67,Centro,401117.8
+Reparto 6-8-10,67,Norte,330407.6
+Reparto 6-8-10,67,Sur,412240.5
+Reparto 6-8-10,68,Centro,397899.5
+Reparto 6-8-10,68,Norte,345474.5
+Reparto 6-8-10,68,Sur,369506.5
+Reparto 6-8-10,69,Centro,444799.5
+Reparto 6-8-10,69,Norte,403311.2
+Reparto 6-8-10,69,Sur,405013.2
+Reparto 6-8-10,70,Centro,435914.7
+Reparto 6-8-10,70,Norte,414284.9
+Reparto 6-8-10,70,Sur,395125.2
+Reparto 6-8-10,71,Centro,339050.1
+Reparto 6-8-10,71,Norte,417325.3
+Reparto 6-8-10,71,Sur,394591.4
+Reparto 6-8-10,72,Centro,298441.6
+Reparto 6-8-10,72,Norte,361701.5
+Reparto 6-8-10,72,Sur,436749.6
+Reparto 6-8-10,73,Centro,390291.7
+Reparto 6-8-10,73,Norte,341620.4
+Reparto 6-8-10,73,Sur,377420.2
+Reparto 6-8-10,74,Centro,364893.5
+Reparto 6-8-10,74,Norte,333883.0
+Reparto 6-8-10,74,Sur,362593.7
+Reparto 6-8-10,75,Centro,408078.8
+Reparto 6-8-10,75,Norte,401280.3
+Reparto 6-8-10,75,Sur,432703.8
+Reparto 6-8-10,76,Centro,364821.7
+Reparto 6-8-10,76,Norte,303380.1
+Reparto 6-8-10,76,Sur,394240.3
+Reparto 6-8-10,77,Centro,438525.8
+Reparto 6-8-10,77,Norte,385036.8
+Reparto 6-8-10,77,Sur,433853.3
+Reparto 6-8-10,78,Centro,353655.2
+Reparto 6-8-10,78,Norte,355596.0
+Reparto 6-8-10,78,Sur,388103.0
+Reparto 6-8-10,79,Centro,356870.0
+Reparto 6-8-10,79,Norte,335526.7
+Reparto 6-8-10,79,Sur,407298.5
+Reparto 6-8-10,80,Centro,412210.8
+Reparto 6-8-10,80,Norte,373387.5
+Reparto 6-8-10,80,Sur,414654.2
+Reparto 6-8-10,81,Centro,323031.5
+Reparto 6-8-10,81,Norte,330028.4
+Reparto 6-8-10,81,Sur,382852.4
+Reparto 6-8-10,82,Centro,447521.8
+Reparto 6-8-10,82,Norte,399809.2
+Reparto 6-8-10,82,Sur,440507.1
+Reparto 6-8-10,83,Centro,412696.8
+Reparto 6-8-10,83,Norte,394966.9
+Reparto 6-8-10,83,Sur,417029.2
+Reparto 6-8-10,84,Centro,371350.1
+Reparto 6-8-10,84,Norte,383060.3
+Reparto 6-8-10,84,Sur,369910.9
+Reparto 6-8-10,85,Centro,407199.9
+Reparto 6-8-10,85,Norte,374141.2
+Reparto 6-8-10,85,Sur,346745.6
+Reparto 6-8-10,86,Centro,365765.7
+Reparto 6-8-10,86,Norte,332422.4
+Reparto 6-8-10,86,Sur,396482.4
+Reparto 6-8-10,87,Centro,376213.5
+Reparto 6-8-10,87,Norte,361417.1
+Reparto 6-8-10,87,Sur,420809.0
+Reparto 6-8-10,88,Centro,358361.8
+Reparto 6-8-10,88,Norte,419719.3
+Reparto 6-8-10,88,Sur,450586.2
+Reparto 6-8-10,89,Centro,417158.7
+Reparto 6-8-10,89,Norte,419204.9
+Reparto 6-8-10,89,Sur,469645.7
+Reparto 6-8-10,90,Centro,303705.6
+Reparto 6-8-10,90,Norte,347742.3
+Reparto 6-8-10,90,Sur,405581.4
+Reparto 6-8-10,91,Centro,385379.7
+Reparto 6-8-10,91,Norte,423497.4
+Reparto 6-8-10,91,Sur,392897.6
+Reparto 6-8-10,92,Centro,418974.2
+Reparto 6-8-10,92,Norte,401462.2
+Reparto 6-8-10,92,Sur,392139.0
+Reparto 6-8-10,93,Centro,434532.3
+Reparto 6-8-10,93,Norte,429646.7
+Reparto 6-8-10,93,Sur,448237.1
+Reparto 6-8-10,94,Centro,406219.0
+Reparto 6-8-10,94,Norte,410680.4
+Reparto 6-8-10,94,Sur,409088.9
+Reparto 6-8-10,95,Centro,353810.1
+Reparto 6-8-10,95,Norte,350671.1
+Reparto 6-8-10,95,Sur,369864.3
+Reparto 6-8-10,96,Centro,439656.1
+Reparto 6-8-10,96,Norte,411779.0
+Reparto 6-8-10,96,Sur,417686.7
+Reparto 6-8-10,97,Centro,361447.8
+Reparto 6-8-10,97,Norte,390947.5
+Reparto 6-8-10,97,Sur,352260.2
+Reparto 6-8-10,98,Centro,432078.4
+Reparto 6-8-10,98,Norte,407489.1
+Reparto 6-8-10,98,Sur,424973.5
+Reparto 6-8-10,99,Centro,396516.3
+Reparto 6-8-10,99,Norte,311277.4
+Reparto 6-8-10,99,Sur,377961.8
+Reparto 6-8-10,100,Centro,427912.5
+Reparto 6-8-10,100,Norte,352777.6
+Reparto 6-8-10,100,Sur,404986.4
+Reparto 6-8-10,101,Centro,428778.3
+Reparto 6-8-10,101,Norte,393083.0
+Reparto 6-8-10,101,Sur,459359.1
+Reparto 6-8-10,102,Centro,348281.9
+Reparto 6-8-10,102,Norte,316915.2
+Reparto 6-8-10,102,Sur,380455.6
+Reparto 6-8-10,103,Centro,427539.5
+Reparto 6-8-10,103,Norte,374010.1
+Reparto 6-8-10,103,Sur,378994.1
+Reparto 6-8-10,104,Centro,329788.7
+Reparto 6-8-10,104,Norte,343292.0
+Reparto 6-8-10,104,Sur,343716.8
+Reparto 6-8-10,105,Centro,431163.7
+Reparto 6-8-10,105,Norte,374851.6
+Reparto 6-8-10,105,Sur,421181.9
+Reparto 6-8-10,106,Centro,405943.1
+Reparto 6-8-10,106,Norte,386491.9
+Reparto 6-8-10,106,Sur,350126.1
+Reparto 6-8-10,107,Centro,426457.1
+Reparto 6-8-10,107,Norte,434797.6
+Reparto 6-8-10,107,Sur,463359.0
+Reparto 6-8-10,108,Centro,411042.5
+Reparto 6-8-10,108,Norte,357545.1
+Reparto 6-8-10,108,Sur,420457.4
+Reparto 6-8-10,109,Centro,433900.9
+Reparto 6-8-10,109,Norte,436791.8
+Reparto 6-8-10,109,Sur,428452.2
+Reparto 6-8-10,110,Centro,387825.1
+Reparto 6-8-10,110,Norte,394168.3
+Reparto 6-8-10,110,Sur,389493.3
+Reparto 6-8-10,111,Centro,435608.3
+Reparto 6-8-10,111,Norte,327594.4
+Reparto 6-8-10,111,Sur,432480.0
+Reparto 6-8-10,112,Centro,396520.6
+Reparto 6-8-10,112,Norte,348281.0
+Reparto 6-8-10,112,Sur,407023.7
+Reparto 6-8-10,113,Centro,459921.0
+Reparto 6-8-10,113,Norte,402782.9
+Reparto 6-8-10,113,Sur,431433.9
+Reparto 6-8-10,114,Centro,444766.8
+Reparto 6-8-10,114,Norte,374208.7
+Reparto 6-8-10,114,Sur,406958.6
+Reparto 6-8-10,115,Centro,397861.4
+Reparto 6-8-10,115,Norte,350126.1
+Reparto 6-8-10,115,Sur,438516.9
+Reparto 6-8-10,116,Centro,343038.7
+Reparto 6-8-10,116,Norte,388807.7
+Reparto 6-8-10,116,Sur,305979.1
+Reparto 6-8-10,117,Centro,417638.2
+Reparto 6-8-10,117,Norte,402978.5
+Reparto 6-8-10,117,Sur,386003.2
+Reparto 6-8-10,118,Centro,367989.5
+Reparto 6-8-10,118,Norte,364307.5
+Reparto 6-8-10,118,Sur,287365.7
+Reparto 6-8-10,119,Centro,416082.3
+Reparto 6-8-10,119,Norte,387209.0
+Reparto 6-8-10,119,Sur,372070.3
+Reparto 6-8-10,120,Centro,453145.6
+Reparto 6-8-10,120,Norte,368408.4
+Reparto 6-8-10,120,Sur,410738.8
+Reparto 6-8-10,121,Centro,429531.6
+Reparto 6-8-10,121,Norte,371202.1
+Reparto 6-8-10,121,Sur,351265.0
+Reparto 6-8-10,122,Centro,413114.7
+Reparto 6-8-10,122,Norte,384470.2
+Reparto 6-8-10,122,Sur,388120.0
+Reparto 6-8-10,123,Centro,358665.5
+Reparto 6-8-10,123,Norte,338178.7
+Reparto 6-8-10,123,Sur,383090.9
+Reparto 6-8-10,124,Centro,420925.1
+Reparto 6-8-10,124,Norte,454231.9
+Reparto 6-8-10,124,Sur,417424.4
+Reparto 6-8-10,125,Centro,411092.0
+Reparto 6-8-10,125,Norte,406008.5
+Reparto 6-8-10,125,Sur,412116.8
+Reparto 6-8-10,126,Centro,357581.9
+Reparto 6-8-10,126,Norte,371746.0
+Reparto 6-8-10,126,Sur,449482.5
+Reparto 6-8-10,127,Centro,435268.9
+Reparto 6-8-10,127,Norte,386886.1
+Reparto 6-8-10,127,Sur,408459.1
+Reparto 6-8-10,128,Centro,397134.4
+Reparto 6-8-10,128,Norte,316730.1
+Reparto 6-8-10,128,Sur,347587.0
+Reparto 6-8-10,129,Centro,348757.5
+Reparto 6-8-10,129,Norte,354216.9
+Reparto 6-8-10,129,Sur,299811.1
+Reparto 6-8-10,130,Centro,428642.5
+Reparto 6-8-10,130,Norte,366055.6
+Reparto 6-8-10,130,Sur,322271.3
+Reparto 6-8-10,131,Centro,406498.7
+Reparto 6-8-10,131,Norte,406014.5
+Reparto 6-8-10,131,Sur,427015.3
+Reparto 6-8-10,132,Centro,363826.4
+Reparto 6-8-10,132,Norte,405933.3
+Reparto 6-8-10,132,Sur,422951.8
+Reparto 6-8-10,133,Centro,420150.0
+Reparto 6-8-10,133,Norte,372185.4
+Reparto 6-8-10,133,Sur,429508.9
+Reparto 6-8-10,134,Centro,380181.2
+Reparto 6-8-10,134,Norte,410643.6
+Reparto 6-8-10,134,Sur,447323.5
+Reparto 6-8-10,135,Centro,398346.5
+Reparto 6-8-10,135,Norte,356312.7
+Reparto 6-8-10,135,Sur,430580.5
+Reparto 6-8-10,136,Centro,384945.0
+Reparto 6-8-10,136,Norte,337304.2
+Reparto 6-8-10,136,Sur,416950.7
+Reparto 6-8-10,137,Centro,371775.8
+Reparto 6-8-10,137,Norte,425824.0
+Reparto 6-8-10,137,Sur,456859.0
+Reparto 6-8-10,138,Centro,382470.8
+Reparto 6-8-10,138,Norte,374360.3
+Reparto 6-8-10,138,Sur,350949.6
+Reparto 6-8-10,139,Centro,403502.0
+Reparto 6-8-10,139,Norte,427482.4
+Reparto 6-8-10,139,Sur,405557.3
+Reparto 6-8-10,140,Centro,417711.2
+Reparto 6-8-10,140,Norte,402819.1
+Reparto 6-8-10,140,Sur,419240.2
+Reparto 6-8-10,141,Centro,371533.0
+Reparto 6-8-10,141,Norte,381477.3
+Reparto 6-8-10,141,Sur,407033.4
+Reparto 6-8-10,142,Centro,309248.7
+Reparto 6-8-10,142,Norte,252494.3
+Reparto 6-8-10,142,Sur,314162.9
+Reparto 6-8-10,143,Centro,331839.7
+Reparto 6-8-10,143,Norte,357546.8
+Reparto 6-8-10,143,Sur,359564.4
+Reparto 6-8-10,144,Centro,298805.6
+Reparto 6-8-10,144,Norte,313422.8
+Reparto 6-8-10,144,Sur,380449.1
+Reparto 6-8-10,145,Centro,363356.5
+Reparto 6-8-10,145,Norte,381645.5
+Reparto 6-8-10,145,Sur,398406.6
+Reparto 6-8-10,146,Centro,362947.9
+Reparto 6-8-10,146,Norte,362120.9
+Reparto 6-8-10,146,Sur,375361.0
+Reparto 6-8-10,147,Centro,446577.6
+Reparto 6-8-10,147,Norte,371667.1
+Reparto 6-8-10,147,Sur,439288.3
+Reparto 6-8-10,148,Centro,409493.9
+Reparto 6-8-10,148,Norte,406582.6
+Reparto 6-8-10,148,Sur,461591.5
+Reparto 6-8-10,149,Centro,415920.5
+Reparto 6-8-10,149,Norte,362925.1
+Reparto 6-8-10,149,Sur,354844.3
+Cada camión al ciclo más corto,0,Centro,508102.3
+Cada camión al ciclo más corto,0,Norte,545163.0
+Cada camión al ciclo más corto,0,Sur,207847.6
+Cada camión al ciclo más corto,1,Centro,437628.2
+Cada camión al ciclo más corto,1,Norte,453854.0
+Cada camión al ciclo más corto,1,Sur,205590.4
+Cada camión al ciclo más corto,2,Centro,528300.3
+Cada camión al ciclo más corto,2,Norte,546666.1
+Cada camión al ciclo más corto,2,Sur,180542.4
+Cada camión al ciclo más corto,3,Centro,508057.0
+Cada camión al ciclo más corto,3,Norte,426906.2
+Cada camión al ciclo más corto,3,Sur,169869.4
+Cada camión al ciclo más corto,4,Centro,430827.1
+Cada camión al ciclo más corto,4,Norte,503210.1
+Cada camión al ciclo más corto,4,Sur,132560.0
+Cada camión al ciclo más corto,5,Centro,514832.0
+Cada camión al ciclo más corto,5,Norte,543577.0
+Cada camión al ciclo más corto,5,Sur,212226.5
+Cada camión al ciclo más corto,6,Centro,527944.4
+Cada camión al ciclo más corto,6,Norte,500148.0
+Cada camión al ciclo más corto,6,Sur,193477.9
+Cada camión al ciclo más corto,7,Centro,506711.7
+Cada camión al ciclo más corto,7,Norte,431168.3
+Cada camión al ciclo más corto,7,Sur,226688.0
+Cada camión al ciclo más corto,8,Centro,535145.9
+Cada camión al ciclo más corto,8,Norte,397352.6
+Cada camión al ciclo más corto,8,Sur,230448.5
+Cada camión al ciclo más corto,9,Centro,493960.2
+Cada camión al ciclo más corto,9,Norte,502727.0
+Cada camión al ciclo más corto,9,Sur,181109.4
+Cada camión al ciclo más corto,10,Centro,474903.3
+Cada camión al ciclo más corto,10,Norte,504075.9
+Cada camión al ciclo más corto,10,Sur,180815.5
+Cada camión al ciclo más corto,11,Centro,462300.3
+Cada camión al ciclo más corto,11,Norte,364006.4
+Cada camión al ciclo más corto,11,Sur,260753.0
+Cada camión al ciclo más corto,12,Centro,467483.4
+Cada camión al ciclo más corto,12,Norte,524334.4
+Cada camión al ciclo más corto,12,Sur,159294.0
+Cada camión al ciclo más corto,13,Centro,480928.0
+Cada camión al ciclo más corto,13,Norte,453121.5
+Cada camión al ciclo más corto,13,Sur,224392.3
+Cada camión al ciclo más corto,14,Centro,500732.0
+Cada camión al ciclo más corto,14,Norte,515748.9
+Cada camión al ciclo más corto,14,Sur,185456.1
+Cada camión al ciclo más corto,15,Centro,486700.0
+Cada camión al ciclo más corto,15,Norte,546223.0
+Cada camión al ciclo más corto,15,Sur,202656.8
+Cada camión al ciclo más corto,16,Centro,472777.4
+Cada camión al ciclo más corto,16,Norte,504048.8
+Cada camión al ciclo más corto,16,Sur,216653.3
+Cada camión al ciclo más corto,17,Centro,521450.7
+Cada camión al ciclo más corto,17,Norte,547049.3
+Cada camión al ciclo más corto,17,Sur,244435.9
+Cada camión al ciclo más corto,18,Centro,520383.4
+Cada camión al ciclo más corto,18,Norte,543528.5
+Cada camión al ciclo más corto,18,Sur,158573.5
+Cada camión al ciclo más corto,19,Centro,490904.7
+Cada camión al ciclo más corto,19,Norte,536569.6
+Cada camión al ciclo más corto,19,Sur,186775.6
+Cada camión al ciclo más corto,20,Centro,488251.0
+Cada camión al ciclo más corto,20,Norte,514279.8
+Cada camión al ciclo más corto,20,Sur,233586.2
+Cada camión al ciclo más corto,21,Centro,463534.8
+Cada camión al ciclo más corto,21,Norte,522714.9
+Cada camión al ciclo más corto,21,Sur,163938.9
+Cada camión al ciclo más corto,22,Centro,492970.5
+Cada camión al ciclo más corto,22,Norte,547914.2
+Cada camión al ciclo más corto,22,Sur,215520.5
+Cada camión al ciclo más corto,23,Centro,439203.4
+Cada camión al ciclo más corto,23,Norte,528876.4
+Cada camión al ciclo más corto,23,Sur,96506.5
+Cada camión al ciclo más corto,24,Centro,500680.3
+Cada camión al ciclo más corto,24,Norte,532154.1
+Cada camión al ciclo más corto,24,Sur,166479.7
+Cada camión al ciclo más corto,25,Centro,519574.2
+Cada camión al ciclo más corto,25,Norte,464233.5
+Cada camión al ciclo más corto,25,Sur,208126.0
+Cada camión al ciclo más corto,26,Centro,488295.7
+Cada camión al ciclo más corto,26,Norte,546438.0
+Cada camión al ciclo más corto,26,Sur,152361.0
+Cada camión al ciclo más corto,27,Centro,501561.0
+Cada camión al ciclo más corto,27,Norte,545659.6
+Cada camión al ciclo más corto,27,Sur,191224.7
+Cada camión al ciclo más corto,28,Centro,521234.2
+Cada camión al ciclo más corto,28,Norte,522347.8
+Cada camión al ciclo más corto,28,Sur,206816.3
+Cada camión al ciclo más corto,29,Centro,492155.9
+Cada camión al ciclo más corto,29,Norte,479530.8
+Cada camión al ciclo más corto,29,Sur,201740.0
+Cada camión al ciclo más corto,30,Centro,491748.4
+Cada camión al ciclo más corto,30,Norte,522936.1
+Cada camión al ciclo más corto,30,Sur,212211.6
+Cada camión al ciclo más corto,31,Centro,467700.7
+Cada camión al ciclo más corto,31,Norte,536429.6
+Cada camión al ciclo más corto,31,Sur,176844.3
+Cada camión al ciclo más corto,32,Centro,467352.7
+Cada camión al ciclo más corto,32,Norte,542830.5
+Cada camión al ciclo más corto,32,Sur,202393.0
+Cada camión al ciclo más corto,33,Centro,517808.3
+Cada camión al ciclo más corto,33,Norte,534097.8
+Cada camión al ciclo más corto,33,Sur,218669.5
+Cada camión al ciclo más corto,34,Centro,450096.8
+Cada camión al ciclo más corto,34,Norte,544986.8
+Cada camión al ciclo más corto,34,Sur,172479.6
+Cada camión al ciclo más corto,35,Centro,515112.4
+Cada camión al ciclo más corto,35,Norte,502155.5
+Cada camión al ciclo más corto,35,Sur,176555.6
+Cada camión al ciclo más corto,36,Centro,536966.7
+Cada camión al ciclo más corto,36,Norte,457612.6
+Cada camión al ciclo más corto,36,Sur,263065.8
+Cada camión al ciclo más corto,37,Centro,495452.8
+Cada camión al ciclo más corto,37,Norte,533977.5
+Cada camión al ciclo más corto,37,Sur,117352.2
+Cada camión al ciclo más corto,38,Centro,503685.7
+Cada camión al ciclo más corto,38,Norte,506200.3
+Cada camión al ciclo más corto,38,Sur,149295.1
+Cada camión al ciclo más corto,39,Centro,476774.0
+Cada camión al ciclo más corto,39,Norte,510731.8
+Cada camión al ciclo más corto,39,Sur,231675.3
+Cada camión al ciclo más corto,40,Centro,522896.5
+Cada camión al ciclo más corto,40,Norte,496141.7
+Cada camión al ciclo más corto,40,Sur,218552.3
+Cada camión al ciclo más corto,41,Centro,451162.4
+Cada camión al ciclo más corto,41,Norte,462562.2
+Cada camión al ciclo más corto,41,Sur,288498.5
+Cada camión al ciclo más corto,42,Centro,475929.7
+Cada camión al ciclo más corto,42,Norte,505878.3
+Cada camión al ciclo más corto,42,Sur,179315.1
+Cada camión al ciclo más corto,43,Centro,518944.0
+Cada camión al ciclo más corto,43,Norte,394144.8
+Cada camión al ciclo más corto,43,Sur,249000.3
+Cada camión al ciclo más corto,44,Centro,449549.3
+Cada camión al ciclo más corto,44,Norte,533681.6
+Cada camión al ciclo más corto,44,Sur,252051.4
+Cada camión al ciclo más corto,45,Centro,467507.2
+Cada camión al ciclo más corto,45,Norte,446566.9
+Cada camión al ciclo más corto,45,Sur,230760.3
+Cada camión al ciclo más corto,46,Centro,501110.8
+Cada camión al ciclo más corto,46,Norte,520830.8
+Cada camión al ciclo más corto,46,Sur,126990.4
+Cada camión al ciclo más corto,47,Centro,487556.7
+Cada camión al ciclo más corto,47,Norte,370551.5
+Cada camión al ciclo más corto,47,Sur,239372.7
+Cada camión al ciclo más corto,48,Centro,465745.6
+Cada camión al ciclo más corto,48,Norte,387224.4
+Cada camión al ciclo más corto,48,Sur,109910.5
+Cada camión al ciclo más corto,49,Centro,495120.4
+Cada camión al ciclo más corto,49,Norte,545025.4
+Cada camión al ciclo más corto,49,Sur,77848.3
+Cada camión al ciclo más corto,50,Centro,442738.8
+Cada camión al ciclo más corto,50,Norte,513770.8
+Cada camión al ciclo más corto,50,Sur,262825.9
+Cada camión al ciclo más corto,51,Centro,428133.5
+Cada camión al ciclo más corto,51,Norte,443761.5
+Cada camión al ciclo más corto,51,Sur,222073.0
+Cada camión al ciclo más corto,52,Centro,450433.1
+Cada camión al ciclo más corto,52,Norte,549823.1
+Cada camión al ciclo más corto,52,Sur,185686.9
+Cada camión al ciclo más corto,53,Centro,508685.9
+Cada camión al ciclo más corto,53,Norte,467719.6
+Cada camión al ciclo más corto,53,Sur,148317.5
+Cada camión al ciclo más corto,54,Centro,504008.8
+Cada camión al ciclo más corto,54,Norte,545736.2
+Cada camión al ciclo más corto,54,Sur,181836.0
+Cada camión al ciclo más corto,55,Centro,532590.7
+Cada camión al ciclo más corto,55,Norte,461806.0
+Cada camión al ciclo más corto,55,Sur,218795.8
+Cada camión al ciclo más corto,56,Centro,450718.8
+Cada camión al ciclo más corto,56,Norte,544797.1
+Cada camión al ciclo más corto,56,Sur,210782.6
+Cada camión al ciclo más corto,57,Centro,443685.7
+Cada camión al ciclo más corto,57,Norte,504297.0
+Cada camión al ciclo más corto,57,Sur,255588.3
+Cada camión al ciclo más corto,58,Centro,439974.6
+Cada camión al ciclo más corto,58,Norte,517326.5
+Cada camión al ciclo más corto,58,Sur,188751.0
+Cada camión al ciclo más corto,59,Centro,524885.3
+Cada camión al ciclo más corto,59,Norte,509624.3
+Cada camión al ciclo más corto,59,Sur,198914.6
+Cada camión al ciclo más corto,60,Centro,456382.3
+Cada camión al ciclo más corto,60,Norte,419203.9
+Cada camión al ciclo más corto,60,Sur,217178.9
+Cada camión al ciclo más corto,61,Centro,496254.3
+Cada camión al ciclo más corto,61,Norte,467610.2
+Cada camión al ciclo más corto,61,Sur,215311.4
+Cada camión al ciclo más corto,62,Centro,461907.6
+Cada camión al ciclo más corto,62,Norte,522144.1
+Cada camión al ciclo más corto,62,Sur,284783.6
+Cada camión al ciclo más corto,63,Centro,511742.6
+Cada camión al ciclo más corto,63,Norte,541353.4
+Cada camión al ciclo más corto,63,Sur,196955.9
+Cada camión al ciclo más corto,64,Centro,514235.4
+Cada camión al ciclo más corto,64,Norte,520103.6
+Cada camión al ciclo más corto,64,Sur,173709.5
+Cada camión al ciclo más corto,65,Centro,516932.3
+Cada camión al ciclo más corto,65,Norte,470356.7
+Cada camión al ciclo más corto,65,Sur,230850.7
+Cada camión al ciclo más corto,66,Centro,425615.3
+Cada camión al ciclo más corto,66,Norte,490132.3
+Cada camión al ciclo más corto,66,Sur,200739.6
+Cada camión al ciclo más corto,67,Centro,522121.8
+Cada camión al ciclo más corto,67,Norte,522365.1
+Cada camión al ciclo más corto,67,Sur,184403.1
+Cada camión al ciclo más corto,68,Centro,502260.5
+Cada camión al ciclo más corto,68,Norte,451568.6
+Cada camión al ciclo más corto,68,Sur,154170.8
+Cada camión al ciclo más corto,69,Centro,525167.3
+Cada camión al ciclo más corto,69,Norte,523863.3
+Cada camión al ciclo más corto,69,Sur,200153.9
+Cada camión al ciclo más corto,70,Centro,458821.2
+Cada camión al ciclo más corto,70,Norte,512521.6
+Cada camión al ciclo más corto,70,Sur,248611.4
+Cada camión al ciclo más corto,71,Centro,461164.9
+Cada camión al ciclo más corto,71,Norte,489788.2
+Cada camión al ciclo más corto,71,Sur,188312.4
+Cada camión al ciclo más corto,72,Centro,470098.3
+Cada camión al ciclo más corto,72,Norte,505549.0
+Cada camión al ciclo más corto,72,Sur,180505.2
+Cada camión al ciclo más corto,73,Centro,478665.3
+Cada camión al ciclo más corto,73,Norte,463698.5
+Cada camión al ciclo más corto,73,Sur,219621.4
+Cada camión al ciclo más corto,74,Centro,504818.3
+Cada camión al ciclo más corto,74,Norte,486770.1
+Cada camión al ciclo más corto,74,Sur,120039.8
+Cada camión al ciclo más corto,75,Centro,434467.6
+Cada camión al ciclo más corto,75,Norte,524730.4
+Cada camión al ciclo más corto,75,Sur,160638.9
+Cada camión al ciclo más corto,76,Centro,536371.1
+Cada camión al ciclo más corto,76,Norte,496346.9
+Cada camión al ciclo más corto,76,Sur,230560.3
+Cada camión al ciclo más corto,77,Centro,484377.1
+Cada camión al ciclo más corto,77,Norte,488805.8
+Cada camión al ciclo más corto,77,Sur,252674.7
+Cada camión al ciclo más corto,78,Centro,431090.7
+Cada camión al ciclo más corto,78,Norte,546922.3
+Cada camión al ciclo más corto,78,Sur,211333.8
+Cada camión al ciclo más corto,79,Centro,483296.2
+Cada camión al ciclo más corto,79,Norte,486374.6
+Cada camión al ciclo más corto,79,Sur,173035.7
+Cada camión al ciclo más corto,80,Centro,504403.1
+Cada camión al ciclo más corto,80,Norte,472366.8
+Cada camión al ciclo más corto,80,Sur,221242.4
+Cada camión al ciclo más corto,81,Centro,507027.3
+Cada camión al ciclo más corto,81,Norte,498425.5
+Cada camión al ciclo más corto,81,Sur,173602.2
+Cada camión al ciclo más corto,82,Centro,395572.3
+Cada camión al ciclo más corto,82,Norte,496818.0
+Cada camión al ciclo más corto,82,Sur,294993.0
+Cada camión al ciclo más corto,83,Centro,490831.1
+Cada camión al ciclo más corto,83,Norte,467590.0
+Cada camión al ciclo más corto,83,Sur,179720.2
+Cada camión al ciclo más corto,84,Centro,492905.6
+Cada camión al ciclo más corto,84,Norte,511608.4
+Cada camión al ciclo más corto,84,Sur,104911.4
+Cada camión al ciclo más corto,85,Centro,492500.4
+Cada camión al ciclo más corto,85,Norte,490766.8
+Cada camión al ciclo más corto,85,Sur,173843.2
+Cada camión al ciclo más corto,86,Centro,450825.0
+Cada camión al ciclo más corto,86,Norte,537584.0
+Cada camión al ciclo más corto,86,Sur,84409.2
+Cada camión al ciclo más corto,87,Centro,494825.0
+Cada camión al ciclo más corto,87,Norte,503974.9
+Cada camión al ciclo más corto,87,Sur,212789.9
+Cada camión al ciclo más corto,88,Centro,470895.3
+Cada camión al ciclo más corto,88,Norte,510288.1
+Cada camión al ciclo más corto,88,Sur,117883.2
+Cada camión al ciclo más corto,89,Centro,484887.3
+Cada camión al ciclo más corto,89,Norte,478855.6
+Cada camión al ciclo más corto,89,Sur,202886.5
+Cada camión al ciclo más corto,90,Centro,519805.2
+Cada camión al ciclo más corto,90,Norte,432164.0
+Cada camión al ciclo más corto,90,Sur,219606.3
+Cada camión al ciclo más corto,91,Centro,458762.8
+Cada camión al ciclo más corto,91,Norte,491614.9
+Cada camión al ciclo más corto,91,Sur,233016.5
+Cada camión al ciclo más corto,92,Centro,519555.4
+Cada camión al ciclo más corto,92,Norte,392481.1
+Cada camión al ciclo más corto,92,Sur,264790.6
+Cada camión al ciclo más corto,93,Centro,530761.2
+Cada camión al ciclo más corto,93,Norte,465875.7
+Cada camión al ciclo más corto,93,Sur,220750.9
+Cada camión al ciclo más corto,94,Centro,514291.5
+Cada camión al ciclo más corto,94,Norte,529784.3
+Cada camión al ciclo más corto,94,Sur,207703.2
+Cada camión al ciclo más corto,95,Centro,503159.8
+Cada camión al ciclo más corto,95,Norte,532521.1
+Cada camión al ciclo más corto,95,Sur,201162.8
+Cada camión al ciclo más corto,96,Centro,329867.1
+Cada camión al ciclo más corto,96,Norte,496120.9
+Cada camión al ciclo más corto,96,Sur,40945.1
+Cada camión al ciclo más corto,97,Centro,518583.7
+Cada camión al ciclo más corto,97,Norte,502576.1
+Cada camión al ciclo más corto,97,Sur,158568.7
+Cada camión al ciclo más corto,98,Centro,527655.6
+Cada camión al ciclo más corto,98,Norte,475860.6
+Cada camión al ciclo más corto,98,Sur,218634.0
+Cada camión al ciclo más corto,99,Centro,513465.7
+Cada camión al ciclo más corto,99,Norte,527594.6
+Cada camión al ciclo más corto,99,Sur,191503.9
+Cada camión al ciclo más corto,100,Centro,475009.0
+Cada camión al ciclo más corto,100,Norte,437531.1
+Cada camión al ciclo más corto,100,Sur,176289.6
+Cada camión al ciclo más corto,101,Centro,465700.1
+Cada camión al ciclo más corto,101,Norte,545387.1
+Cada camión al ciclo más corto,101,Sur,183214.2
+Cada camión al ciclo más corto,102,Centro,465633.2
+Cada camión al ciclo más corto,102,Norte,510148.8
+Cada camión al ciclo más corto,102,Sur,74243.2
+Cada camión al ciclo más corto,103,Centro,388134.1
+Cada camión al ciclo más corto,103,Norte,550295.4
+Cada camión al ciclo más corto,103,Sur,215036.8
+Cada camión al ciclo más corto,104,Centro,478982.0
+Cada camión al ciclo más corto,104,Norte,544660.8
+Cada camión al ciclo más corto,104,Sur,197378.2
+Cada camión al ciclo más corto,105,Centro,400730.3
+Cada camión al ciclo más corto,105,Norte,522170.5
+Cada camión al ciclo más corto,105,Sur,134618.1
+Cada camión al ciclo más corto,106,Centro,501803.6
+Cada camión al ciclo más corto,106,Norte,528676.3
+Cada camión al ciclo más corto,106,Sur,110568.4
+Cada camión al ciclo más corto,107,Centro,505384.3
+Cada camión al ciclo más corto,107,Norte,491843.6
+Cada camión al ciclo más corto,107,Sur,193937.3
+Cada camión al ciclo más corto,108,Centro,522498.7
+Cada camión al ciclo más corto,108,Norte,458893.4
+Cada camión al ciclo más corto,108,Sur,246313.1
+Cada camión al ciclo más corto,109,Centro,491045.3
+Cada camión al ciclo más corto,109,Norte,517887.3
+Cada camión al ciclo más corto,109,Sur,228711.1
+Cada camión al ciclo más corto,110,Centro,480283.8
+Cada camión al ciclo más corto,110,Norte,537164.0
+Cada camión al ciclo más corto,110,Sur,88532.4
+Cada camión al ciclo más corto,111,Centro,429446.2
+Cada camión al ciclo más corto,111,Norte,512351.8
+Cada camión al ciclo más corto,111,Sur,206702.8
+Cada camión al ciclo más corto,112,Centro,495319.7
+Cada camión al ciclo más corto,112,Norte,509469.4
+Cada camión al ciclo más corto,112,Sur,160890.0
+Cada camión al ciclo más corto,113,Centro,516392.4
+Cada camión al ciclo más corto,113,Norte,547599.8
+Cada camión al ciclo más corto,113,Sur,154885.8
+Cada camión al ciclo más corto,114,Centro,514967.2
+Cada camión al ciclo más corto,114,Norte,511902.7
+Cada camión al ciclo más corto,114,Sur,182511.3
+Cada camión al ciclo más corto,115,Centro,450147.5
+Cada camión al ciclo más corto,115,Norte,539486.5
+Cada camión al ciclo más corto,115,Sur,164662.8
+Cada camión al ciclo más corto,116,Centro,480084.4
+Cada camión al ciclo más corto,116,Norte,527494.5
+Cada camión al ciclo más corto,116,Sur,143162.4
+Cada camión al ciclo más corto,117,Centro,510954.1
+Cada camión al ciclo más corto,117,Norte,379228.8
+Cada camión al ciclo más corto,117,Sur,239464.6
+Cada camión al ciclo más corto,118,Centro,512349.2
+Cada camión al ciclo más corto,118,Norte,521075.3
+Cada camión al ciclo más corto,118,Sur,243220.9
+Cada camión al ciclo más corto,119,Centro,509711.1
+Cada camión al ciclo más corto,119,Norte,534745.9
+Cada camión al ciclo más corto,119,Sur,213489.1
+Cada camión al ciclo más corto,120,Centro,524690.7
+Cada camión al ciclo más corto,120,Norte,544910.5
+Cada camión al ciclo más corto,120,Sur,193908.6
+Cada camión al ciclo más corto,121,Centro,466521.3
+Cada camión al ciclo más corto,121,Norte,528505.3
+Cada camión al ciclo más corto,121,Sur,169018.0
+Cada camión al ciclo más corto,122,Centro,480625.8
+Cada camión al ciclo más corto,122,Norte,544417.8
+Cada camión al ciclo más corto,122,Sur,248275.8
+Cada camión al ciclo más corto,123,Centro,482118.4
+Cada camión al ciclo más corto,123,Norte,509555.3
+Cada camión al ciclo más corto,123,Sur,144872.0
+Cada camión al ciclo más corto,124,Centro,482649.8
+Cada camión al ciclo más corto,124,Norte,546221.5
+Cada camión al ciclo más corto,124,Sur,182232.4
+Cada camión al ciclo más corto,125,Centro,471915.4
+Cada camión al ciclo más corto,125,Norte,525759.0
+Cada camión al ciclo más corto,125,Sur,114533.2
+Cada camión al ciclo más corto,126,Centro,489609.8
+Cada camión al ciclo más corto,126,Norte,493878.2
+Cada camión al ciclo más corto,126,Sur,172968.9
+Cada camión al ciclo más corto,127,Centro,506995.4
+Cada camión al ciclo más corto,127,Norte,514612.3
+Cada camión al ciclo más corto,127,Sur,200193.6
+Cada camión al ciclo más corto,128,Centro,492583.7
+Cada camión al ciclo más corto,128,Norte,523975.6
+Cada camión al ciclo más corto,128,Sur,179659.8
+Cada camión al ciclo más corto,129,Centro,402053.2
+Cada camión al ciclo más corto,129,Norte,509759.4
+Cada camión al ciclo más corto,129,Sur,21222.2
+Cada camión al ciclo más corto,130,Centro,485613.4
+Cada camión al ciclo más corto,130,Norte,457263.1
+Cada camión al ciclo más corto,130,Sur,178516.2
+Cada camión al ciclo más corto,131,Centro,458225.4
+Cada camión al ciclo más corto,131,Norte,517055.6
+Cada camión al ciclo más corto,131,Sur,270553.4
+Cada camión al ciclo más corto,132,Centro,471665.4
+Cada camión al ciclo más corto,132,Norte,444205.5
+Cada camión al ciclo más corto,132,Sur,302180.9
+Cada camión al ciclo más corto,133,Centro,488448.8
+Cada camión al ciclo más corto,133,Norte,521458.1
+Cada camión al ciclo más corto,133,Sur,196928.1
+Cada camión al ciclo más corto,134,Centro,516807.4
+Cada camión al ciclo más corto,134,Norte,471539.7
+Cada camión al ciclo más corto,134,Sur,257257.5
+Cada camión al ciclo más corto,135,Centro,478098.3
+Cada camión al ciclo más corto,135,Norte,480577.9
+Cada camión al ciclo más corto,135,Sur,169435.3
+Cada camión al ciclo más corto,136,Centro,492898.7
+Cada camión al ciclo más corto,136,Norte,515057.7
+Cada camión al ciclo más corto,136,Sur,237985.9
+Cada camión al ciclo más corto,137,Centro,489019.1
+Cada camión al ciclo más corto,137,Norte,545392.6
+Cada camión al ciclo más corto,137,Sur,202702.0
+Cada camión al ciclo más corto,138,Centro,463439.0
+Cada camión al ciclo más corto,138,Norte,475263.5
+Cada camión al ciclo más corto,138,Sur,199232.1
+Cada camión al ciclo más corto,139,Centro,481482.4
+Cada camión al ciclo más corto,139,Norte,541193.0
+Cada camión al ciclo más corto,139,Sur,94676.7
+Cada camión al ciclo más corto,140,Centro,500826.9
+Cada camión al ciclo más corto,140,Norte,502315.7
+Cada camión al ciclo más corto,140,Sur,205579.4
+Cada camión al ciclo más corto,141,Centro,529132.5
+Cada camión al ciclo más corto,141,Norte,522013.9
+Cada camión al ciclo más corto,141,Sur,224138.3
+Cada camión al ciclo más corto,142,Centro,486071.2
+Cada camión al ciclo más corto,142,Norte,440486.0
+Cada camión al ciclo más corto,142,Sur,247064.6
+Cada camión al ciclo más corto,143,Centro,511540.9
+Cada camión al ciclo más corto,143,Norte,542401.5
+Cada camión al ciclo más corto,143,Sur,256021.9
+Cada camión al ciclo más corto,144,Centro,526528.6
+Cada camión al ciclo más corto,144,Norte,526817.1
+Cada camión al ciclo más corto,144,Sur,188427.3
+Cada camión al ciclo más corto,145,Centro,510770.0
+Cada camión al ciclo más corto,145,Norte,489669.2
+Cada camión al ciclo más corto,145,Sur,253502.4
+Cada camión al ciclo más corto,146,Centro,529941.0
+Cada camión al ciclo más corto,146,Norte,540038.9
+Cada camión al ciclo más corto,146,Sur,199203.3
+Cada camión al ciclo más corto,147,Centro,397435.7
+Cada camión al ciclo más corto,147,Norte,492608.5
+Cada camión al ciclo más corto,147,Sur,200338.8
+Cada camión al ciclo más corto,148,Centro,507021.7
+Cada camión al ciclo más corto,148,Norte,488987.9
+Cada camión al ciclo más corto,148,Sur,246838.5
+Cada camión al ciclo más corto,149,Centro,473568.9
+Cada camión al ciclo más corto,149,Norte,544870.0
+Cada camión al ciclo más corto,149,Sur,225094.9
